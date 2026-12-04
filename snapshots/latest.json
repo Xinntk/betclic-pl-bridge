@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
   "source": "direct_betclic",
-  "generated_at_warsaw": "2026-12-04T19:11:05.149225+01:00",
+  "generated_at_warsaw": "2026-12-04T23:39:36.788469+01:00",
   "date_warsaw": "2026-12-04",
   "fallback_max_age_seconds": 5400,
   "sports": {
     "football": {
       "sport": "football",
-      "source": "direct_betclic",
-      "stale": false,
+      "source": "previous_same_day",
+      "stale": true,
       "event_count": 37,
       "stale_event_ids": [],
       "summary_only_event_ids": [],
@@ -477,6 +477,11 @@
           "stage": "validation",
           "detail": "dropped 1 malformed event row(s)",
           "malformed_event_count": 1
+        },
+        {
+          "stage": "discovery",
+          "competition_id": 122,
+          "detail": "Incomplete gRPC-web frame"
         }
       ],
       "events": [
@@ -7566,7 +7571,7 @@
       "sport": "tennis",
       "source": "direct_betclic",
       "stale": false,
-      "event_count": 6,
+      "event_count": 1,
       "stale_event_ids": [],
       "summary_only_event_ids": [],
       "discovery": {
@@ -7586,715 +7591,10 @@
       "errors": [],
       "events": [
         {
-          "id": 1298133797588992,
-          "name": "Federico Agustin Gomez - Lucio Ratti",
-          "date": "2026-12-04T16:52:11.0000000Z",
-          "date_warsaw": "2026-12-04T17:52:11+01:00",
-          "competition": "Temuco Challenger",
-          "competition_id": 31922,
-          "is_live": false,
-          "teams": [
-            {
-              "name": "Federico Agustin Gomez",
-              "short": "F. Gomez"
-            },
-            {
-              "name": "Lucio Ratti",
-              "short": "L. Ratti"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Zwycięzca meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Federico Agustin Gomez",
-                  "odds": 1.09
-                },
-                {
-                  "name": "Lucio Ratti",
-                  "odds": 4.3
-                }
-              ]
-            },
-            {
-              "name": "2. set - Gem 8 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Federico Agustin Gomez",
-                  "odds": 1.13
-                },
-                {
-                  "name": "Lucio Ratti",
-                  "odds": 3.4
-                }
-              ]
-            },
-            {
-              "name": "2. set - Gem 9 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Federico Agustin Gomez",
-                  "odds": 2.3
-                },
-                {
-                  "name": "Lucio Ratti",
-                  "odds": 1.35
-                }
-              ]
-            },
-            {
-              "name": "Wynik w setach",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "2 - 0",
-                  "odds": 1.5
-                },
-                {
-                  "name": "1 - 2",
-                  "odds": 4.5
-                },
-                {
-                  "name": "2 - 1",
-                  "odds": 2.75
-                }
-              ]
-            },
-            {
-              "name": "2. set - Gem 8 - Punkt 2 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Federico Agustin Gomez",
-                  "odds": 1.38
-                },
-                {
-                  "name": "Lucio Ratti",
-                  "odds": 2.2
-                }
-              ]
-            },
-            {
-              "name": "2. set - Gem 8 - Punkt 3 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Federico Agustin Gomez",
-                  "odds": 1.38
-                },
-                {
-                  "name": "Lucio Ratti",
-                  "odds": 2.2
-                }
-              ]
-            },
-            {
-              "name": "2. set - Gem 8 - Punkt 4 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Federico Agustin Gomez",
-                  "odds": 1.35
-                },
-                {
-                  "name": "Lucio Ratti",
-                  "odds": 2.3
-                }
-              ]
-            },
-            {
-              "name": "2. set - Gem 9 - Punkt 1 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Federico Agustin Gomez",
-                  "odds": 1.9
-                },
-                {
-                  "name": "Lucio Ratti",
-                  "odds": 1.53
-                }
-              ]
-            },
-            {
-              "name": "2. set - Gem 9 - Punkt 2 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Federico Agustin Gomez",
-                  "odds": 1.9
-                },
-                {
-                  "name": "Lucio Ratti",
-                  "odds": 1.53
-                }
-              ]
-            },
-            {
-              "name": "2. set - Gem 9 - Punkt 3 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Federico Agustin Gomez",
-                  "odds": 1.9
-                },
-                {
-                  "name": "Lucio Ratti",
-                  "odds": 1.53
-                }
-              ]
-            },
-            {
-              "name": "2. set - Gem 9 - Punkt 4 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Federico Agustin Gomez",
-                  "odds": 1.95
-                },
-                {
-                  "name": "Lucio Ratti",
-                  "odds": 1.5
-                }
-              ]
-            },
-            {
-              "name": "Lucio Ratti wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 2.0
-                },
-                {
-                  "name": "Nie",
-                  "odds": 1.52
-                }
-              ]
-            },
-            {
-              "name": "Handicap setowy",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Federico Agustin Gomez (-1,5)",
-                  "odds": 1.52
-                },
-                {
-                  "name": "Lucio Ratti (+1.5)",
-                  "odds": 2.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": 1298041826988032,
-          "name": "Valerio Aboian - Franco Agamenone",
-          "date": "2026-12-04T17:50:00.0000000Z",
-          "date_warsaw": "2026-12-04T18:50:00+01:00",
-          "competition": "Bogota 2 Challenger",
-          "competition_id": 39152,
-          "is_live": true,
-          "teams": [
-            {
-              "name": "Valerio Aboian",
-              "short": "V. Aboian"
-            },
-            {
-              "name": "Franco Agamenone",
-              "short": "F. Agamenone"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Zwycięzca meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Valerio Aboian",
-                  "odds": 1.6
-                },
-                {
-                  "name": "Franco Agamenone",
-                  "odds": 1.9
-                }
-              ]
-            },
-            {
-              "name": "1. set - Gem 5 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Valerio Aboian",
-                  "odds": 3.0
-                },
-                {
-                  "name": "Franco Agamenone",
-                  "odds": 1.18
-                }
-              ]
-            },
-            {
-              "name": "Wynik w setach",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "2 - 0",
-                  "odds": 2.5
-                },
-                {
-                  "name": "0 - 2",
-                  "odds": 2.9
-                },
-                {
-                  "name": "2 - 1",
-                  "odds": 3.45
-                },
-                {
-                  "name": "1 - 2",
-                  "odds": 4.4
-                }
-              ]
-            },
-            {
-              "name": "1. set - Gem 4 - Punkt 2 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Valerio Aboian",
-                  "odds": 1.4
-                },
-                {
-                  "name": "Franco Agamenone",
-                  "odds": 2.15
-                }
-              ]
-            },
-            {
-              "name": "1. set - Gem 4 - Punkt 3 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Valerio Aboian",
-                  "odds": 1.4
-                },
-                {
-                  "name": "Franco Agamenone",
-                  "odds": 2.15
-                }
-              ]
-            },
-            {
-              "name": "1. set - Gem 4 - Punkt 4 - Zwycięzca",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Valerio Aboian",
-                  "odds": 1.4
-                },
-                {
-                  "name": "Franco Agamenone",
-                  "odds": 2.15
-                }
-              ]
-            },
-            {
-              "name": "Valerio Aboian wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.25
-                },
-                {
-                  "name": "Nie",
-                  "odds": 2.75
-                }
-              ]
-            },
-            {
-              "name": "Franco Agamenone wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.32
-                },
-                {
-                  "name": "Nie",
-                  "odds": 2.45
-                }
-              ]
-            },
-            {
-              "name": "Handicap setowy",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Valerio Aboian (-1,5)",
-                  "odds": 2.5
-                },
-                {
-                  "name": "Franco Agamenone (+1.5)",
-                  "odds": 1.35
-                },
-                {
-                  "name": "Valerio Aboian (+1,5)",
-                  "odds": 1.25
-                },
-                {
-                  "name": "Franco Agamenone (-1.5)",
-                  "odds": 2.8
-                }
-              ]
-            },
-            {
-              "name": "Czy obaj zawodnicy wygrają seta w meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 2.05
-                },
-                {
-                  "name": "Nie",
-                  "odds": 1.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": 1297184711507968,
-          "name": "Carlos Maria Zarate - Igor Ribeiro Marcondes",
-          "date": "2026-12-04T18:43:26.0000000Z",
-          "date_warsaw": "2026-12-04T19:43:26+01:00",
-          "competition": "Temuco Challenger",
-          "competition_id": 31922,
-          "is_live": false,
-          "teams": [
-            {
-              "name": "Carlos Maria Zarate",
-              "short": "C. Zarate"
-            },
-            {
-              "name": "Igor Ribeiro Marcondes",
-              "short": "I. Ribeiro Marcondes"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Zwycięzca meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Carlos Maria Zarate",
-                  "odds": 3.4
-                },
-                {
-                  "name": "Igor Ribeiro Marcondes",
-                  "odds": 1.27
-                }
-              ]
-            },
-            {
-              "name": "Carlos Maria Zarate wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.94
-                },
-                {
-                  "name": "Nie",
-                  "odds": 1.71
-                }
-              ]
-            },
-            {
-              "name": "Igor Ribeiro Marcondes wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.1
-                },
-                {
-                  "name": "Nie",
-                  "odds": 5.2
-                }
-              ]
-            },
-            {
-              "name": "Wynik w setach",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "2 - 0",
-                  "odds": 6.0
-                },
-                {
-                  "name": "0 - 2",
-                  "odds": 1.71
-                },
-                {
-                  "name": "2 - 1",
-                  "odds": 7.0
-                },
-                {
-                  "name": "1 - 2",
-                  "odds": 3.85
-                }
-              ]
-            },
-            {
-              "name": "Handicap setowy",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Carlos Maria Zarate (-1,5)",
-                  "odds": 6.0
-                },
-                {
-                  "name": "Igor Ribeiro Marcondes (+1.5)",
-                  "odds": 1.1
-                },
-                {
-                  "name": "Carlos Maria Zarate (+1,5)",
-                  "odds": 1.94
-                },
-                {
-                  "name": "Igor Ribeiro Marcondes (-1.5)",
-                  "odds": 1.71
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": 1297281227694080,
-          "name": "Nicolas Jarry - Felipe Alves",
-          "date": "2026-12-04T19:30:00.0000000Z",
-          "date_warsaw": "2026-12-04T20:30:00+01:00",
-          "competition": "Bogota 2 Challenger",
-          "competition_id": 39152,
-          "is_live": true,
-          "teams": [
-            {
-              "name": "Nicolas Jarry",
-              "short": "N. Jarry"
-            },
-            {
-              "name": "Felipe Alves",
-              "short": "F. Alves"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Zwycięzca meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Nicolas Jarry",
-                  "odds": 1.7
-                },
-                {
-                  "name": "Felipe Alves",
-                  "odds": 2.03
-                }
-              ]
-            },
-            {
-              "name": "Nicolas Jarry wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.27
-                },
-                {
-                  "name": "Nie",
-                  "odds": 3.2
-                }
-              ]
-            },
-            {
-              "name": "Felipe Alves wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.39
-                },
-                {
-                  "name": "Nie",
-                  "odds": 2.6
-                }
-              ]
-            },
-            {
-              "name": "Wynik w setach",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "2 - 0",
-                  "odds": 2.65
-                },
-                {
-                  "name": "0 - 2",
-                  "odds": 3.35
-                },
-                {
-                  "name": "2 - 1",
-                  "odds": 3.9
-                },
-                {
-                  "name": "1 - 2",
-                  "odds": 4.4
-                }
-              ]
-            },
-            {
-              "name": "Handicap setowy",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Nicolas Jarry (-1,5)",
-                  "odds": 2.65
-                },
-                {
-                  "name": "Felipe Alves (+1.5)",
-                  "odds": 1.39
-                },
-                {
-                  "name": "Nicolas Jarry (+1,5)",
-                  "odds": 1.27
-                },
-                {
-                  "name": "Felipe Alves (-1.5)",
-                  "odds": 3.35
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": 1298305835368448,
-          "name": "Nicolas Kicker - Matias Soto",
-          "date": "2026-12-04T19:30:00.0000000Z",
-          "date_warsaw": "2026-12-04T20:30:00+01:00",
-          "competition": "Temuco Challenger",
-          "competition_id": 31922,
-          "is_live": false,
-          "teams": [
-            {
-              "name": "Nicolas Kicker",
-              "short": "N. Kicker"
-            },
-            {
-              "name": "Matias Soto",
-              "short": "M. Soto"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Zwycięzca meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Nicolas Kicker",
-                  "odds": 1.6
-                },
-                {
-                  "name": "Matias Soto",
-                  "odds": 2.2
-                }
-              ]
-            },
-            {
-              "name": "Nicolas Kicker wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.25
-                },
-                {
-                  "name": "Nie",
-                  "odds": 3.35
-                }
-              ]
-            },
-            {
-              "name": "Matias Soto wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.5
-                },
-                {
-                  "name": "Nie",
-                  "odds": 2.31
-                }
-              ]
-            },
-            {
-              "name": "Wynik w setach",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "2 - 0",
-                  "odds": 2.31
-                },
-                {
-                  "name": "0 - 2",
-                  "odds": 3.5
-                },
-                {
-                  "name": "2 - 1",
-                  "odds": 4.1
-                },
-                {
-                  "name": "1 - 2",
-                  "odds": 5.0
-                }
-              ]
-            },
-            {
-              "name": "Handicap setowy",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Nicolas Kicker (-1,5)",
-                  "odds": 2.31
-                },
-                {
-                  "name": "Matias Soto (+1.5)",
-                  "odds": 1.5
-                },
-                {
-                  "name": "Nicolas Kicker (+1,5)",
-                  "odds": 1.25
-                },
-                {
-                  "name": "Matias Soto (-1.5)",
-                  "odds": 3.5
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": 1297215939162116,
           "name": "Stefan Horia Haita - Stefan Kozlov",
-          "date": "2026-12-04T20:40:00.0000000Z",
-          "date_warsaw": "2026-12-04T21:40:00+01:00",
+          "date": "2026-12-04T20:30:00.0000000Z",
+          "date_warsaw": "2026-12-04T21:30:00+01:00",
           "competition": "Bogota 2 Challenger",
           "competition_id": 39152,
           "is_live": true,
@@ -8315,11 +7615,43 @@
               "selections": [
                 {
                   "name": "Stefan Horia Haita",
-                  "odds": 4.6
+                  "odds": 3.85
                 },
                 {
                   "name": "Stefan Kozlov",
-                  "odds": 1.16
+                  "odds": 1.12
+                }
+              ]
+            },
+            {
+              "name": "Wynik w setach",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "2 - 1",
+                  "odds": 4.65
+                },
+                {
+                  "name": "0 - 2",
+                  "odds": 1.85
+                },
+                {
+                  "name": "1 - 2",
+                  "odds": 2.35
+                }
+              ]
+            },
+            {
+              "name": "2. set - Gem 12 - Punkt 8 - Zwycięzca",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Stefan Horia Haita",
+                  "odds": 2.2
+                },
+                {
+                  "name": "Stefan Kozlov",
+                  "odds": 1.37
                 }
               ]
             },
@@ -8329,47 +7661,11 @@
               "selections": [
                 {
                   "name": "Tak",
-                  "odds": 2.28
+                  "odds": 1.65
                 },
                 {
                   "name": "Nie",
-                  "odds": 1.51
-                }
-              ]
-            },
-            {
-              "name": "Stefan Kozlov wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.05
-                },
-                {
-                  "name": "Nie",
-                  "odds": 6.6
-                }
-              ]
-            },
-            {
-              "name": "Wynik w setach",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "2 - 0",
-                  "odds": 9.0
-                },
-                {
-                  "name": "0 - 2",
-                  "odds": 1.51
-                },
-                {
-                  "name": "2 - 1",
-                  "odds": 8.8
-                },
-                {
-                  "name": "1 - 2",
-                  "odds": 3.85
+                  "odds": 1.85
                 }
               ]
             },
@@ -8378,20 +7674,26 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Stefan Horia Haita (-1,5)",
-                  "odds": 9.0
-                },
-                {
-                  "name": "Stefan Kozlov (+1.5)",
-                  "odds": 1.05
-                },
-                {
                   "name": "Stefan Horia Haita (+1,5)",
-                  "odds": 2.28
+                  "odds": 1.65
                 },
                 {
                   "name": "Stefan Kozlov (-1.5)",
-                  "odds": 1.51
+                  "odds": 1.85
+                }
+              ]
+            },
+            {
+              "name": "Czy obaj zawodnicy wygrają seta w meczu",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Tak",
+                  "odds": 1.65
+                },
+                {
+                  "name": "Nie",
+                  "odds": 1.85
                 }
               ]
             }
