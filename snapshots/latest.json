@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "source": "direct_betclic",
-  "generated_at_warsaw": "2026-12-18T16:38:15.126499+01:00",
+  "generated_at_warsaw": "2026-12-18T19:43:33.870446+01:00",
   "date_warsaw": "2026-12-18",
   "fallback_max_age_seconds": 5400,
   "sports": {
@@ -9,12 +9,19 @@
       "sport": "football",
       "source": "direct_betclic",
       "stale": false,
-      "event_count": 34,
+      "event_count": 35,
       "stale_event_ids": [],
       "summary_only_event_ids": [],
       "discovery": {
         "source": "competitions",
         "selected_competitions": [
+          {
+            "id": 6,
+            "name": "Serie A",
+            "category": "",
+            "country_code": "IT",
+            "country_name": "Włochy"
+          },
           {
             "id": 7,
             "name": "La Liga",
@@ -28,13 +35,6 @@
             "category": "",
             "country_code": "EN",
             "country_name": "Anglia"
-          },
-          {
-            "id": 6,
-            "name": "Serie A",
-            "category": "",
-            "country_code": "IT",
-            "country_name": "Włochy"
           },
           {
             "id": 5,
@@ -346,9 +346,9 @@
           }
         ],
         "selected_competition_ids": [
+          6,
           7,
           3,
-          6,
           5,
           36,
           44,
@@ -398,13 +398,7 @@
         "partial": false,
         "errors": []
       },
-      "errors": [
-        {
-          "stage": "validation",
-          "detail": "dropped 1 malformed event row(s)",
-          "malformed_event_count": 1
-        }
-      ],
+      "errors": [],
       "events": [
         {
           "id": 1296981676802048,
@@ -431,15 +425,15 @@
               "selections": [
                 {
                   "name": "Nîmes Olympique",
-                  "odds": 2.52
+                  "odds": 4.9
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.08
+                  "odds": 1.38
                 },
                 {
                   "name": "AS Cannes",
-                  "odds": 2.4
+                  "odds": 6.1
                 }
               ]
             },
@@ -449,57 +443,11 @@
               "selections": [
                 {
                   "name": "Nîmes Olympique",
-                  "odds": 1.85
+                  "odds": 1.8
                 },
                 {
                   "name": "AS Cannes",
-                  "odds": 1.85
-                }
-              ]
-            },
-            {
-              "name": "Gole Powyżej/Poniżej",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.04
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 6.25
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.29
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 2.92
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.92
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.67
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 3.17
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.24
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 5.4
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.07
+                  "odds": 1.9
                 }
               ]
             },
@@ -509,29 +457,37 @@
               "selections": [
                 {
                   "name": "Nîmes Olympique lub remis",
-                  "odds": 1.44
+                  "odds": 1.1
                 },
                 {
                   "name": "Nîmes lub Cannes",
-                  "odds": 1.27
+                  "odds": 2.5
                 },
                 {
                   "name": "Remis lub AS Cannes",
-                  "odds": 1.42
+                  "odds": 1.12
                 }
               ]
             },
             {
-              "name": "Oba zespoły strzelą gola lub Powyżej 2,5 gola w meczu",
+              "name": "Gole Powyżej/Poniżej",
               "suspended": false,
               "selections": [
                 {
-                  "name": "Tak",
-                  "odds": 1.5
+                  "name": "Powyżej 2,5",
+                  "odds": 2.45
                 },
                 {
-                  "name": "Nie",
-                  "odds": 2.3
+                  "name": "Poniżej 2,5",
+                  "odds": 1.44
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 10.0
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.03
                 }
               ]
             },
@@ -540,28 +496,16 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.3
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 3.03
-                },
-                {
                   "name": "Powyżej 1,5",
-                  "odds": 2.42
+                  "odds": 3.8
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.41
+                  "odds": 1.19
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 6.6
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.09
+                  "odds": 18.0
                 }
               ]
             },
@@ -570,28 +514,70 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.29
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 3.1
-                },
-                {
                   "name": "Powyżej 1,5",
-                  "odds": 2.38
+                  "odds": 4.15
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.43
+                  "odds": 1.16
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 6.4
+                  "odds": 20.0
+                }
+              ]
+            },
+            {
+              "name": "Handicap",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Nîmes Olympique (-2)",
+                  "odds": 100.0
                 },
                 {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.09
+                  "name": "Remis (Nîmes Olympique -2)",
+                  "odds": 30.0
+                },
+                {
+                  "name": "AS Cannes (+2)",
+                  "odds": 1.01
+                },
+                {
+                  "name": "Nîmes Olympique (-1)",
+                  "odds": 35.0
+                },
+                {
+                  "name": "Remis (Nîmes Olympique -1)",
+                  "odds": 5.25
+                },
+                {
+                  "name": "AS Cannes (+1)",
+                  "odds": 1.15
+                },
+                {
+                  "name": "Nîmes Olympique (+1)",
+                  "odds": 1.12
+                },
+                {
+                  "name": "Remis (Nîmes Olympique +1)",
+                  "odds": 5.75
+                },
+                {
+                  "name": "AS Cannes (-1)",
+                  "odds": 40.0
+                },
+                {
+                  "name": "Nîmes Olympique (+2)",
+                  "odds": 1.01
+                },
+                {
+                  "name": "Remis (Nîmes Olympique +2)",
+                  "odds": 30.0
+                },
+                {
+                  "name": "AS Cannes (-2)",
+                  "odds": 100.0
                 }
               ]
             }
@@ -622,75 +608,15 @@
               "selections": [
                 {
                   "name": "Nice",
-                  "odds": 2.05
+                  "odds": 1.08
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.38
+                  "odds": 4.7
                 },
                 {
                   "name": "Toulouse",
-                  "odds": 2.8
-                }
-              ]
-            },
-            {
-              "name": "Zwycięzca rywalizacji",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Nice",
-                  "odds": 1.65
-                },
-                {
-                  "name": "Toulouse",
-                  "odds": 2.1
-                }
-              ]
-            },
-            {
-              "name": "Gole Powyżej/Poniżej",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.02
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 7.25
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.14
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 4.05
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.52
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 2.15
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 2.27
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.48
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 3.7
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.18
+                  "odds": 50.0
                 }
               ]
             },
@@ -699,30 +625,46 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Nice lub remis",
-                  "odds": 1.34
-                },
-                {
                   "name": "Nice lub Toulouse",
-                  "odds": 1.24
+                  "odds": 1.06
                 },
                 {
                   "name": "Remis lub Toulouse",
-                  "odds": 1.59
+                  "odds": 4.3
                 }
               ]
             },
             {
-              "name": "Oba zespoły strzelą gola lub Powyżej 2,5 gola w meczu",
+              "name": "Gole Powyżej/Poniżej",
               "suspended": false,
               "selections": [
                 {
-                  "name": "Tak",
-                  "odds": 1.3
+                  "name": "Powyżej 3,5",
+                  "odds": 2.5
                 },
                 {
-                  "name": "Nie",
-                  "odds": 3.1
+                  "name": "Poniżej 3,5",
+                  "odds": 1.37
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 6.5
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.02
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 7.75
+                },
+                {
+                  "name": "Powyżej 6,5",
+                  "odds": 7.75
+                },
+                {
+                  "name": "Powyżej 7,5",
+                  "odds": 7.75
                 }
               ]
             },
@@ -731,28 +673,20 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.16
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 4.6
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.79
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 1.78
-                },
-                {
                   "name": "Powyżej 2,5",
-                  "odds": 3.73
+                  "odds": 3.4
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.22
+                  "odds": 1.15
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 7.0
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 9.0
                 }
               ]
             },
@@ -761,28 +695,62 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.23
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 3.58
-                },
-                {
                   "name": "Powyżej 1,5",
-                  "odds": 2.12
+                  "odds": 3.8
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.54
+                  "odds": 1.11
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 5.1
+                  "odds": 7.0
                 },
                 {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.13
+                  "name": "Powyżej 3,5",
+                  "odds": 9.0
+                }
+              ]
+            },
+            {
+              "name": "Handicap",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Nice (-4)",
+                  "odds": 100.0
+                },
+                {
+                  "name": "Remis (Nice -4)",
+                  "odds": 7.0
+                },
+                {
+                  "name": "Nice (-3)",
+                  "odds": 80.0
+                },
+                {
+                  "name": "Remis (Nice -3)",
+                  "odds": 7.25
+                },
+                {
+                  "name": "Nice (-2)",
+                  "odds": 33.0
+                },
+                {
+                  "name": "Remis (Nice -2)",
+                  "odds": 4.3
+                },
+                {
+                  "name": "Toulouse (+2)",
+                  "odds": 1.12
+                },
+                {
+                  "name": "Remis (Nice +1)",
+                  "odds": 7.0
+                },
+                {
+                  "name": "Toulouse (-1)",
+                  "odds": 100.0
                 }
               ]
             }
@@ -813,75 +781,15 @@
               "selections": [
                 {
                   "name": "Reims",
-                  "odds": 1.59
+                  "odds": 3.9
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.45
+                  "odds": 1.32
                 },
                 {
                   "name": "FC Rouen",
-                  "odds": 4.5
-                }
-              ]
-            },
-            {
-              "name": "Zwycięzca rywalizacji",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Reims",
-                  "odds": 1.33
-                },
-                {
-                  "name": "FC Rouen",
-                  "odds": 3.0
-                }
-              ]
-            },
-            {
-              "name": "Gole Powyżej/Poniżej",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.04
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 6.5
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.26
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 3.03
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.85
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.73
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 3.03
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.27
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 5.1
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.08
+                  "odds": 7.5
                 }
               ]
             },
@@ -890,30 +798,46 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Reims lub remis",
-                  "odds": 1.15
-                },
-                {
                   "name": "Reims lub Rouen",
-                  "odds": 1.21
+                  "odds": 2.6
                 },
                 {
                   "name": "Remis lub FC Rouen",
-                  "odds": 2.05
+                  "odds": 1.1
                 }
               ]
             },
             {
-              "name": "Oba zespoły strzelą gola lub Powyżej 2,5 gola w meczu",
+              "name": "Gole Powyżej/Poniżej",
               "suspended": false,
               "selections": [
                 {
-                  "name": "Tak",
-                  "odds": 1.5
+                  "name": "Powyżej 4,5",
+                  "odds": 2.6
                 },
                 {
-                  "name": "Nie",
-                  "odds": 2.35
+                  "name": "Poniżej 4,5",
+                  "odds": 1.35
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 6.75
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.02
+                },
+                {
+                  "name": "Powyżej 6,5",
+                  "odds": 7.75
+                },
+                {
+                  "name": "Powyżej 7,5",
+                  "odds": 7.75
+                },
+                {
+                  "name": "Powyżej 8,5",
+                  "odds": 7.75
                 }
               ]
             },
@@ -922,28 +846,24 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.15
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 4.7
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.77
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 1.81
-                },
-                {
                   "name": "Powyżej 2,5",
-                  "odds": 3.6
+                  "odds": 3.25
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.23
+                  "odds": 1.17
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 6.5
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.01
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 9.0
                 }
               ]
             },
@@ -952,28 +872,66 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.56
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 2.13
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 3.55
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 1.19
-                },
-                {
                   "name": "Powyżej 2,5",
-                  "odds": 14.25
+                  "odds": 4.4
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.02
+                  "odds": 1.07
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 7.0
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 10.0
+                }
+              ]
+            },
+            {
+              "name": "Handicap",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Reims (-2)",
+                  "odds": 75.0
+                },
+                {
+                  "name": "Remis (Reims -2)",
+                  "odds": 7.25
+                },
+                {
+                  "name": "Reims (-1)",
+                  "odds": 28.0
+                },
+                {
+                  "name": "Remis (Reims -1)",
+                  "odds": 4.05
+                },
+                {
+                  "name": "FC Rouen (+1)",
+                  "odds": 1.15
+                },
+                {
+                  "name": "Reims (+1)",
+                  "odds": 1.05
+                },
+                {
+                  "name": "Remis (Reims +1)",
+                  "odds": 5.5
+                },
+                {
+                  "name": "FC Rouen (-1)",
+                  "odds": 75.0
+                },
+                {
+                  "name": "Remis (Reims +2)",
+                  "odds": 7.0
+                },
+                {
+                  "name": "FC Rouen (-2)",
+                  "odds": 100.0
                 }
               ]
             }
@@ -1004,15 +962,15 @@
               "selections": [
                 {
                   "name": "Kasimpasa",
-                  "odds": 6.25
+                  "odds": 8.25
                 },
                 {
                   "name": "Remis ",
-                  "odds": 4.8
+                  "odds": 1.45
                 },
                 {
                   "name": "Fenerbahce",
-                  "odds": 1.37
+                  "odds": 2.9
                 }
               ]
             },
@@ -1022,15 +980,15 @@
               "selections": [
                 {
                   "name": "Kasimpasa lub remis",
-                  "odds": 2.8
+                  "odds": 1.19
                 },
                 {
                   "name": "Kasimpasa lub Fenerbahce",
-                  "odds": 1.14
+                  "odds": 2.0
                 },
                 {
                   "name": "Remis lub Fenerbahce",
-                  "odds": 1.1
+                  "odds": 1.02
                 }
               ]
             },
@@ -1039,58 +997,20 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.12
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 4.8
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.44
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 2.47
-                },
-                {
-                  "name": "Powyżej 3,5",
+                  "name": "Powyżej 0,5",
                   "odds": 2.1
                 },
                 {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.61
+                  "name": "Poniżej 0,5",
+                  "odds": 1.52
                 },
                 {
-                  "name": "Powyżej 4,5",
-                  "odds": 3.37
+                  "name": "Powyżej 1,5",
+                  "odds": 6.25
                 },
                 {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.25
-                },
-                {
-                  "name": "Powyżej 5,5",
-                  "odds": 5.5
-                },
-                {
-                  "name": "Poniżej 5,5",
-                  "odds": 1.09
-                }
-              ]
-            },
-            {
-              "name": "Oba zespoły strzelą gola lub Powyżej 2,5 gola w meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.25
-                },
-                {
-                  "name": "Nie",
-                  "odds": 3.3
+                  "name": "Poniżej 1,5",
+                  "odds": 1.03
                 }
               ]
             },
@@ -1100,35 +1020,11 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.51
+                  "odds": 5.1
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.3
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 3.33
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 1.25
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 11.5
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.04
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 9.75
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.01
+                  "odds": 1.07
                 }
               ]
             },
@@ -1138,43 +1034,57 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.06
+                  "odds": 2.6
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 8.75
+                  "odds": 1.33
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.37
+                  "odds": 7.25
+                }
+              ]
+            },
+            {
+              "name": "Handicap",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Kasimpasa (-1)",
+                  "odds": 28.0
                 },
                 {
-                  "name": "Poniżej 1,5",
-                  "odds": 2.68
+                  "name": "Remis (Kasimpasa -1)",
+                  "odds": 6.75
                 },
                 {
-                  "name": "Powyżej 2,5",
-                  "odds": 2.15
+                  "name": "Fenerbahce (+1)",
+                  "odds": 1.04
                 },
                 {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.58
+                  "name": "Kasimpasa (+1)",
+                  "odds": 1.28
                 },
                 {
-                  "name": "Powyżej 3,5",
-                  "odds": 3.75
+                  "name": "Remis (Kasimpasa +1)",
+                  "odds": 3.4
                 },
                 {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.2
+                  "name": "Fenerbahce (-1)",
+                  "odds": 14.0
                 },
                 {
-                  "name": "Powyżej 4,5",
-                  "odds": 6.6
+                  "name": "Kasimpasa (+2)",
+                  "odds": 1.01
                 },
                 {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.06
+                  "name": "Remis (Kasimpasa +2)",
+                  "odds": 9.0
+                },
+                {
+                  "name": "Fenerbahce (-2)",
+                  "odds": 25.0
                 }
               ]
             }
@@ -1200,38 +1110,12 @@
           ],
           "markets": [
             {
-              "name": "Wynik meczu (z wyłączeniem dogrywki)",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Amed Sportif Faaliyetler",
-                  "odds": 2.25
-                },
-                {
-                  "name": "Remis ",
-                  "odds": 3.3
-                },
-                {
-                  "name": "Goztepe",
-                  "odds": 2.83
-                }
-              ]
-            },
-            {
               "name": "Podwójna Szansa",
               "suspended": false,
               "selections": [
                 {
-                  "name": "Amed Sportif Faaliyetler lub remis",
-                  "odds": 1.37
-                },
-                {
-                  "name": "Amed Sportif Faaliyetler lub Goztepe",
-                  "odds": 1.28
-                },
-                {
                   "name": "Remis lub Goztepe",
-                  "odds": 1.55
+                  "odds": 28.0
                 }
               ]
             },
@@ -1240,66 +1124,16 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.03
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 7.75
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.22
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 3.58
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.72
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.93
-                },
-                {
                   "name": "Powyżej 3,5",
-                  "odds": 2.72
+                  "odds": 2.98
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.37
+                  "odds": 1.29
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 4.7
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.13
-                },
-                {
-                  "name": "Powyżej 5,5",
-                  "odds": 7.5
-                },
-                {
-                  "name": "Poniżej 5,5",
-                  "odds": 1.04
-                }
-              ]
-            },
-            {
-              "name": "Oba zespoły strzelą gola lub Powyżej 2,5 gola w meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.4
-                },
-                {
-                  "name": "Nie",
-                  "odds": 2.7
+                  "odds": 8.0
                 }
               ]
             },
@@ -1308,44 +1142,12 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.22
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 3.85
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 2.05
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 1.63
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 4.65
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.17
-                },
-                {
                   "name": "Powyżej 3,5",
-                  "odds": 7.75
+                  "odds": 4.5
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.03
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 9.75
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.01
+                  "odds": 1.09
                 }
               ]
             },
@@ -1355,43 +1157,65 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.29
+                  "odds": 4.3
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 3.25
+                  "odds": 1.1
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.35
+                  "odds": 20.0
+                }
+              ]
+            },
+            {
+              "name": "Handicap",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Amed Sportif Faaliyetler (-4)",
+                  "odds": 30.0
                 },
                 {
-                  "name": "Poniżej 1,5",
-                  "odds": 1.48
+                  "name": "Remis (Amed Sportif Faaliyetler -4)",
+                  "odds": 5.5
                 },
                 {
-                  "name": "Powyżej 2,5",
+                  "name": "Goztepe (+4)",
+                  "odds": 1.08
+                },
+                {
+                  "name": "Amed Sportif Faaliyetler (-3)",
                   "odds": 6.0
                 },
                 {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.11
+                  "name": "Remis (Amed Sportif Faaliyetler -3)",
+                  "odds": 1.24
                 },
                 {
-                  "name": "Powyżej 3,5",
-                  "odds": 8.75
+                  "name": "Goztepe (+3)",
+                  "odds": 5.75
                 },
                 {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.02
+                  "name": "Amed Sportif Faaliyetler (-2)",
+                  "odds": 1.09
                 },
                 {
-                  "name": "Powyżej 4,5",
-                  "odds": 10.0
+                  "name": "Remis (Amed Sportif Faaliyetler -2)",
+                  "odds": 5.25
                 },
                 {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.01
+                  "name": "Goztepe (+2)",
+                  "odds": 26.0
+                },
+                {
+                  "name": "Remis (Amed Sportif Faaliyetler -1)",
+                  "odds": 16.0
+                },
+                {
+                  "name": "Goztepe (+1)",
+                  "odds": 35.0
                 }
               ]
             }
@@ -1422,15 +1246,15 @@
               "selections": [
                 {
                   "name": "Bursaspor",
-                  "odds": 1.24
+                  "odds": 1.01
                 },
                 {
                   "name": "Remis ",
-                  "odds": 5.25
+                  "odds": 6.9
                 },
                 {
                   "name": "Ümraniyespor",
-                  "odds": 8.0
+                  "odds": 175.0
                 }
               ]
             },
@@ -1439,16 +1263,8 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Bursaspor lub remis",
-                  "odds": 1.07
-                },
-                {
-                  "name": "Bursaspor lub Ümraniyespor",
-                  "odds": 1.11
-                },
-                {
                   "name": "Remis lub Ümraniyespor",
-                  "odds": 2.47
+                  "odds": 3.08
                 }
               ]
             },
@@ -1457,48 +1273,20 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.13
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 7.75
-                },
-                {
                   "name": "Powyżej 2,5",
-                  "odds": 1.53
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 3.63
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 2.3
+                  "odds": 2.2
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 2.15
+                  "odds": 1.41
                 },
                 {
-                  "name": "Powyżej 4,5",
-                  "odds": 3.68
+                  "name": "Powyżej 3,5",
+                  "odds": 5.4
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.38
-                },
-                {
-                  "name": "Powyżej 5,5",
-                  "odds": 6.4
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.13
-                },
-                {
-                  "name": "Poniżej 5,5",
-                  "odds": 1.06
+                  "odds": 1.03
                 }
               ]
             },
@@ -1507,44 +1295,16 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.07
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 8.25
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.34
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 2.53
-                },
-                {
                   "name": "Powyżej 2,5",
-                  "odds": 2.18
+                  "odds": 2.73
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.51
+                  "odds": 1.26
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 3.8
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.14
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 6.75
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.05
+                  "odds": 5.9
                 }
               ]
             },
@@ -1554,23 +1314,200 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.69
+                  "odds": 4.9
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 1.9
+                  "odds": 1.05
+                }
+              ]
+            },
+            {
+              "name": "Handicap",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Bursaspor (-3)",
+                  "odds": 17.5
+                },
+                {
+                  "name": "Remis (Bursaspor -3)",
+                  "odds": 3.6
+                },
+                {
+                  "name": "Ümraniyespor (+3)",
+                  "odds": 1.21
+                },
+                {
+                  "name": "Bursaspor (-2)",
+                  "odds": 3.07
+                },
+                {
+                  "name": "Remis (Bursaspor -2)",
+                  "odds": 1.36
+                },
+                {
+                  "name": "Ümraniyespor (+2)",
+                  "odds": 10.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1300879466594304,
+          "name": "Frosinone - Lazio",
+          "date": "2026-12-18T17:30:00.0000000Z",
+          "date_warsaw": "2026-12-18T18:30:00+01:00",
+          "competition": "Serie A",
+          "competition_id": 6,
+          "is_live": true,
+          "teams": [
+            {
+              "name": "Frosinone",
+              "short": "Frosinone"
+            },
+            {
+              "name": "Lazio",
+              "short": "Lazio"
+            }
+          ],
+          "markets": [
+            {
+              "name": "Wynik meczu (z wyłączeniem dogrywki)",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Frosinone",
+                  "odds": 35.0
+                },
+                {
+                  "name": "Remis ",
+                  "odds": 15.25
+                }
+              ]
+            },
+            {
+              "name": "Podwójna Szansa",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Frosinone lub remis",
+                  "odds": 10.0
+                }
+              ]
+            },
+            {
+              "name": "Gole Powyżej/Poniżej",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 1.13
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 5.5
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 1.64
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 2.05
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 3.0
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.3
+                },
+                {
+                  "name": "Powyżej 6,5",
+                  "odds": 6.5
+                },
+                {
+                  "name": "Poniżej 6,5",
+                  "odds": 1.07
+                },
+                {
+                  "name": "Powyżej 7,5",
+                  "odds": 12.0
+                },
+                {
+                  "name": "Poniżej 7,5",
+                  "odds": 1.01
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - Frosinone",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 0,5",
+                  "odds": 1.53
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 2.35
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 4.2
+                  "odds": 3.3
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.11
+                  "odds": 1.25
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 6.9
+                  "odds": 9.0
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 1.03
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 40.0
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - Lazio",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 1.55
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 2.3
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 3.5
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.22
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 9.5
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.02
+                },
+                {
+                  "name": "Powyżej 6,5",
+                  "odds": 25.0
                 }
               ]
             }
@@ -1601,61 +1538,15 @@
               "selections": [
                 {
                   "name": "Energie Cottbus",
-                  "odds": 4.15
+                  "odds": 4.2
                 },
                 {
                   "name": "Remis ",
-                  "odds": 4.15
+                  "odds": 2.33
                 },
                 {
                   "name": "Holstein Kiel",
-                  "odds": 1.61
-                }
-              ]
-            },
-            {
-              "name": "Gole Powyżej/Poniżej",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.09
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 4.1
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.43
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 2.38
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 2.12
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.54
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 3.45
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.2
-                },
-                {
-                  "name": "Powyżej 5,5",
-                  "odds": 5.25
-                },
-                {
-                  "name": "Poniżej 5,5",
-                  "odds": 1.05
+                  "odds": 2.03
                 }
               ]
             },
@@ -1665,29 +1556,57 @@
               "selections": [
                 {
                   "name": "Energie Cottbus lub remis",
-                  "odds": 1.88
+                  "odds": 1.4
                 },
                 {
                   "name": "Energie Cottbus lub Holstein Kiel",
-                  "odds": 1.2
+                  "odds": 1.32
                 },
                 {
                   "name": "Remis lub Holstein Kiel",
-                  "odds": 1.2
+                  "odds": 1.14
                 }
               ]
             },
             {
-              "name": "Oba zespoły strzelą gola lub Powyżej 2,5 gola w meczu",
+              "name": "Gole Powyżej/Poniżej",
               "suspended": false,
               "selections": [
                 {
-                  "name": "Tak",
-                  "odds": 1.28
+                  "name": "Powyżej 0,5",
+                  "odds": 1.17
                 },
                 {
-                  "name": "Nie",
-                  "odds": 3.2
+                  "name": "Poniżej 0,5",
+                  "odds": 3.3
+                },
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 1.9
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 1.57
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 3.65
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 1.13
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 5.6
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.02
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 6.25
                 }
               ]
             },
@@ -1697,35 +1616,23 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.28
+                  "odds": 1.97
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.95
+                  "odds": 1.53
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.52
+                  "odds": 4.95
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.38
+                  "odds": 1.04
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 5.4
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.07
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 9.0
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.01
+                  "odds": 6.25
                 }
               ]
             },
@@ -1735,43 +1642,73 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.07
+                  "odds": 1.44
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 5.4
+                  "odds": 2.15
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.48
+                  "odds": 3.15
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.25
+                  "odds": 1.19
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.6
+                  "odds": 5.6
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.36
+                  "odds": 1.02
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 4.85
+                  "odds": 28.0
+                }
+              ]
+            },
+            {
+              "name": "Handicap",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Energie Cottbus (-1)",
+                  "odds": 15.25
                 },
                 {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.12
+                  "name": "Remis (Energie Cottbus -1)",
+                  "odds": 4.7
                 },
                 {
-                  "name": "Powyżej 4,5",
-                  "odds": 8.0
+                  "name": "Holstein Kiel (+1)",
+                  "odds": 1.13
                 },
                 {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.02
+                  "name": "Energie Cottbus (+1)",
+                  "odds": 1.51
+                },
+                {
+                  "name": "Remis (Energie Cottbus +1)",
+                  "odds": 3.25
+                },
+                {
+                  "name": "Holstein Kiel (-1)",
+                  "odds": 5.25
+                },
+                {
+                  "name": "Energie Cottbus (+2)",
+                  "odds": 1.09
+                },
+                {
+                  "name": "Remis (Energie Cottbus +2)",
+                  "odds": 5.75
+                },
+                {
+                  "name": "Holstein Kiel (-2)",
+                  "odds": 15.0
                 }
               ]
             }
@@ -1802,15 +1739,15 @@
               "selections": [
                 {
                   "name": "Nuremberg",
-                  "odds": 1.71
+                  "odds": 1.2
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.9
+                  "odds": 4.1
                 },
                 {
                   "name": "Osnabrück",
-                  "odds": 3.88
+                  "odds": 11.5
                 }
               ]
             },
@@ -1819,16 +1756,12 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Nuremberg lub remis",
-                  "odds": 1.22
-                },
-                {
                   "name": "Nuremberg lub Osnabrück",
-                  "odds": 1.22
+                  "odds": 1.08
                 },
                 {
                   "name": "Remis lub Osnabrück",
-                  "odds": 1.79
+                  "odds": 2.55
                 }
               ]
             },
@@ -1837,58 +1770,40 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.01
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 7.75
-                },
-                {
                   "name": "Powyżej 1,5",
-                  "odds": 1.13
+                  "odds": 1.17
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 4.3
+                  "odds": 3.6
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 1.48
+                  "odds": 2.1
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 2.25
+                  "odds": 1.53
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 2.27
+                  "odds": 4.8
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.47
+                  "odds": 1.08
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 3.8
+                  "odds": 7.75
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.17
-                }
-              ]
-            },
-            {
-              "name": "Oba zespoły strzelą gola lub Powyżej 2,5 gola w meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.3
+                  "odds": 1.01
                 },
                 {
-                  "name": "Nie",
-                  "odds": 3.0
+                  "name": "Powyżej 5,5",
+                  "odds": 20.0
                 }
               ]
             },
@@ -1897,44 +1812,24 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.09
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 5.0
-                },
-                {
                   "name": "Powyżej 1,5",
-                  "odds": 1.58
+                  "odds": 1.47
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.05
+                  "odds": 2.1
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.83
+                  "odds": 3.35
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.3
+                  "odds": 1.16
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 5.4
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.1
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 8.5
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.02
+                  "odds": 12.0
                 }
               ]
             },
@@ -1944,35 +1839,23 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.27
+                  "odds": 1.95
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.98
+                  "odds": 1.62
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.53
+                  "odds": 4.8
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.38
+                  "odds": 1.05
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 5.4
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.07
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 9.0
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.01
+                  "odds": 15.0
                 }
               ]
             }
@@ -2003,61 +1886,15 @@
               "selections": [
                 {
                   "name": "Viktoria Köln",
-                  "odds": 1.41
+                  "odds": 1.85
                 },
                 {
                   "name": "Remis ",
-                  "odds": 4.8
+                  "odds": 2.95
                 },
                 {
                   "name": "Waldhof Mannheim",
-                  "odds": 4.45
-                }
-              ]
-            },
-            {
-              "name": "Gole Powyżej/Poniżej",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.07
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 4.15
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.32
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 2.48
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 1.89
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.58
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 2.93
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.22
-                },
-                {
-                  "name": "Powyżej 5,5",
-                  "odds": 4.5
-                },
-                {
-                  "name": "Poniżej 5,5",
-                  "odds": 1.07
+                  "odds": 3.55
                 }
               ]
             },
@@ -2067,15 +1904,57 @@
               "selections": [
                 {
                   "name": "Viktoria Köln lub remis",
-                  "odds": 1.14
+                  "odds": 1.17
                 },
                 {
                   "name": "Viktoria Köln lub Waldhof Mannheim",
-                  "odds": 1.13
+                  "odds": 1.22
                 },
                 {
                   "name": "Remis lub Waldhof Mannheim",
-                  "odds": 1.95
+                  "odds": 1.47
+                }
+              ]
+            },
+            {
+              "name": "Gole Powyżej/Poniżej",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 0,5",
+                  "odds": 1.07
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 4.4
+                },
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 1.57
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 1.91
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 2.72
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 1.26
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 4.75
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.05
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 6.0
                 }
               ]
             },
@@ -2084,28 +1963,28 @@
               "suspended": false,
               "selections": [
                 {
+                  "name": "Powyżej 0,5",
+                  "odds": 1.3
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 2.55
+                },
+                {
                   "name": "Powyżej 1,5",
-                  "odds": 1.32
+                  "odds": 2.57
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.37
+                  "odds": 1.3
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.07
+                  "odds": 4.95
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.43
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 3.7
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.12
+                  "odds": 1.04
                 }
               ]
             },
@@ -2115,27 +1994,23 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.28
+                  "odds": 1.68
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.65
+                  "odds": 1.77
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.5
+                  "odds": 4.05
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.32
+                  "odds": 1.09
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 4.85
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.05
+                  "odds": 6.1
                 }
               ]
             }
@@ -2166,15 +2041,15 @@
               "selections": [
                 {
                   "name": "Wil",
-                  "odds": 2.62
+                  "odds": 2.45
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.37
+                  "odds": 2.95
                 },
                 {
                   "name": "Stade Ls Ouchy",
-                  "odds": 2.17
+                  "odds": 2.25
                 }
               ]
             },
@@ -2184,15 +2059,15 @@
               "selections": [
                 {
                   "name": "Wil lub remis",
-                  "odds": 1.53
+                  "odds": 1.32
                 },
                 {
                   "name": "Wil lub Stade Ls Ouchy",
-                  "odds": 1.24
+                  "odds": 1.19
                 },
                 {
                   "name": "Remis lub Stade Ls Ouchy",
-                  "odds": 1.39
+                  "odds": 1.27
                 }
               ]
             },
@@ -2201,44 +2076,48 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.02
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 7.25
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.15
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 3.95
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.54
-                },
-                {
                   "name": "Poniżej 2,5",
-                  "odds": 2.12
+                  "odds": 10.0
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 2.32
+                  "odds": 1.18
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.46
+                  "odds": 3.1
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 3.8
+                  "odds": 1.65
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.17
+                  "odds": 1.77
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 2.6
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.27
+                },
+                {
+                  "name": "Powyżej 6,5",
+                  "odds": 4.25
+                },
+                {
+                  "name": "Poniżej 6,5",
+                  "odds": 1.07
+                },
+                {
+                  "name": "Powyżej 7,5",
+                  "odds": 5.9
+                },
+                {
+                  "name": "Powyżej 8,5",
+                  "odds": 15.0
                 }
               ]
             },
@@ -2247,28 +2126,36 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.22
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 3.7
-                },
-                {
                   "name": "Powyżej 1,5",
-                  "odds": 2.07
+                  "odds": 1.19
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.57
+                  "odds": 2.85
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 4.9
+                  "odds": 2.05
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.14
+                  "odds": 1.42
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 3.9
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.07
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 6.0
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 20.0
                 }
               ]
             },
@@ -2277,28 +2164,36 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
+                  "name": "Powyżej 1,5",
                   "odds": 1.17
                 },
                 {
-                  "name": "Poniżej 0,5",
-                  "odds": 4.3
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.87
-                },
-                {
                   "name": "Poniżej 1,5",
-                  "odds": 1.71
+                  "odds": 3.0
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 4.05
+                  "odds": 1.95
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.19
+                  "odds": 1.48
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 3.8
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.08
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 6.0
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 20.0
                 }
               ]
             }
@@ -2329,15 +2224,15 @@
               "selections": [
                 {
                   "name": "Nyon",
-                  "odds": 5.25
+                  "odds": 4.4
                 },
                 {
                   "name": "Remis ",
-                  "odds": 4.25
+                  "odds": 3.7
                 },
                 {
                   "name": "Yverdon",
-                  "odds": 1.4
+                  "odds": 1.45
                 }
               ]
             },
@@ -2347,61 +2242,15 @@
               "selections": [
                 {
                   "name": "Nyon lub remis",
-                  "odds": 2.48
+                  "odds": 1.9
                 },
                 {
                   "name": "Nyon lub Yverdon",
-                  "odds": 1.15
+                  "odds": 1.11
                 },
                 {
                   "name": "Remis lub Yverdon",
-                  "odds": 1.11
-                }
-              ]
-            },
-            {
-              "name": "Gole Powyżej/Poniżej",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.12
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 4.35
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.45
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 2.33
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 2.12
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.54
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 3.38
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 1.21
-                },
-                {
-                  "name": "Powyżej 5,5",
-                  "odds": 5.4
-                },
-                {
-                  "name": "Poniżej 5,5",
-                  "odds": 1.07
+                  "odds": 1.08
                 }
               ]
             },
@@ -2411,27 +2260,39 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.45
+                  "odds": 1.02
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.42
+                  "odds": 7.5
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 3.03
+                  "odds": 1.55
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.27
+                  "odds": 1.85
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 10.25
+                  "odds": 3.05
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.04
+                  "odds": 1.16
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 5.0
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.01
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 15.0
                 }
               ]
             },
@@ -2441,27 +2302,39 @@
               "selections": [
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.41
+                  "odds": 1.07
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.42
+                  "odds": 3.9
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.33
+                  "odds": 1.52
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.48
+                  "odds": 1.88
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 3.95
+                  "odds": 2.65
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.15
+                  "odds": 1.23
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 4.6
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.03
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 7.0
                 }
               ]
             }
@@ -2492,15 +2365,15 @@
               "selections": [
                 {
                   "name": "Rapperswil-Jona",
-                  "odds": 2.28
+                  "odds": 1.58
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.25
+                  "odds": 3.3
                 },
                 {
                   "name": "Etoile-Carouge",
-                  "odds": 2.53
+                  "odds": 3.9
                 }
               ]
             },
@@ -2510,15 +2383,15 @@
               "selections": [
                 {
                   "name": "Rapperswil-Jona lub remis",
-                  "odds": 1.41
+                  "odds": 1.1
                 },
                 {
                   "name": "Rapperswil-Jona lub Etoile-Carouge",
-                  "odds": 1.25
+                  "odds": 1.13
                 },
                 {
                   "name": "Remis lub Etoile-Carouge",
-                  "odds": 1.48
+                  "odds": 1.72
                 }
               ]
             },
@@ -2527,44 +2400,52 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.02
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 7.25
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.15
+                  "name": "Powyżej 2,5",
+                  "odds": 1.16
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 4.0
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.54
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 2.12
+                  "odds": 11.0
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 2.3
+                  "odds": 1.57
                 },
                 {
-                  "name": "Poniżej 3,5",
-                  "odds": 1.46
+                  "name": "Poniżej 2,5",
+                  "odds": 3.25
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 3.78
+                  "odds": 2.5
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.88
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 3.95
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.17
+                  "odds": 1.3
+                },
+                {
+                  "name": "Powyżej 6,5",
+                  "odds": 5.6
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.09
+                },
+                {
+                  "name": "Powyżej 7,5",
+                  "odds": 10.0
+                },
+                {
+                  "name": "Poniżej 6,5",
+                  "odds": 1.01
                 }
               ]
             },
@@ -2573,28 +2454,36 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.18
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 4.15
-                },
-                {
                   "name": "Powyżej 1,5",
-                  "odds": 1.92
+                  "odds": 1.2
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.67
+                  "odds": 2.8
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 4.25
+                  "odds": 2.05
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.18
+                  "odds": 1.42
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 3.8
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.08
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 6.0
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 20.0
                 }
               ]
             },
@@ -2604,27 +2493,35 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.2
+                  "odds": 1.15
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 3.9
+                  "odds": 3.8
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.0
+                  "odds": 1.8
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.61
+                  "odds": 1.57
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 4.65
+                  "odds": 3.35
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.16
+                  "odds": 1.12
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 5.25
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 15.0
                 }
               ]
             }
@@ -2655,7 +2552,7 @@
               "selections": [
                 {
                   "name": "Patro Eisden Maasmechelen",
-                  "odds": 1.63
+                  "odds": 1.58
                 },
                 {
                   "name": "Remis ",
@@ -2673,15 +2570,15 @@
               "selections": [
                 {
                   "name": "Patro Eisden Maasmechelen lub remis",
-                  "odds": 1.18
+                  "odds": 1.16
                 },
                 {
                   "name": "Patro Eisden Maasmechelen lub Excelsior Virton",
-                  "odds": 1.21
+                  "odds": 1.18
                 },
                 {
                   "name": "Remis lub Excelsior Virton",
-                  "odds": 1.98
+                  "odds": 2.02
                 }
               ]
             },
@@ -2695,39 +2592,39 @@
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 7.25
+                  "odds": 6.4
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.17
+                  "odds": 1.16
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 3.8
+                  "odds": 3.65
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 1.58
+                  "odds": 1.56
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 2.05
+                  "odds": 2.02
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 2.4
+                  "odds": 2.35
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.42
+                  "odds": 1.4
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 3.95
+                  "odds": 3.78
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.15
+                  "odds": 1.14
                 }
               ]
             },
@@ -2741,23 +2638,23 @@
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 5.6
+                  "odds": 5.75
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.62
+                  "odds": 1.6
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.0
+                  "odds": 2.02
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 3.03
+                  "odds": 2.98
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.31
+                  "odds": 1.32
                 }
               ]
             },
@@ -2767,23 +2664,23 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.39
+                  "odds": 1.41
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.62
+                  "odds": 2.55
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.78
+                  "odds": 2.87
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.31
+                  "odds": 1.3
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 8.75
+                  "odds": 9.25
                 },
                 {
                   "name": "Poniżej 2,5",
@@ -2818,15 +2715,15 @@
               "selections": [
                 {
                   "name": "Telstar",
-                  "odds": 1.62
+                  "odds": 1.7
                 },
                 {
                   "name": "Remis ",
-                  "odds": 4.05
+                  "odds": 3.83
                 },
                 {
                   "name": "Willem II",
-                  "odds": 4.85
+                  "odds": 4.35
                 }
               ]
             },
@@ -2836,7 +2733,7 @@
               "selections": [
                 {
                   "name": "Telstar lub remis",
-                  "odds": 1.17
+                  "odds": 1.19
                 },
                 {
                   "name": "Telstar lub Willem II",
@@ -2844,7 +2741,7 @@
                 },
                 {
                   "name": "Remis lub Willem II",
-                  "odds": 2.2
+                  "odds": 2.03
                 }
               ]
             },
@@ -2858,23 +2755,23 @@
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 9.5
+                  "odds": 8.75
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.2
+                  "odds": 1.19
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 4.1
+                  "odds": 3.95
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 1.64
+                  "odds": 1.65
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 2.13
+                  "odds": 2.07
                 },
                 {
                   "name": "Powyżej 3,5",
@@ -2882,23 +2779,23 @@
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.45
+                  "odds": 1.43
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 4.45
+                  "odds": 4.4
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.17
+                  "odds": 1.16
                 },
                 {
                   "name": "Powyżej 5,5",
-                  "odds": 7.5
+                  "odds": 7.25
                 },
                 {
                   "name": "Poniżej 5,5",
-                  "odds": 1.06
+                  "odds": 1.05
                 }
               ]
             },
@@ -2922,39 +2819,39 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.12
+                  "odds": 1.13
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 6.0
+                  "odds": 5.6
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.61
+                  "odds": 1.67
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.13
+                  "odds": 2.03
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.93
+                  "odds": 3.13
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.36
+                  "odds": 1.32
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 5.4
+                  "odds": 5.75
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.1
+                  "odds": 1.09
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 9.0
+                  "odds": 9.5
                 },
                 {
                   "name": "Poniżej 4,5",
@@ -2968,31 +2865,31 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.47
+                  "odds": 1.43
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.48
+                  "odds": 2.62
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 3.15
+                  "odds": 2.98
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.29
+                  "odds": 1.32
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 10.25
+                  "odds": 9.25
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.05
+                  "odds": 1.06
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 10.75
+                  "odds": 10.5
                 },
                 {
                   "name": "Poniżej 3,5",
@@ -3027,15 +2924,15 @@
               "selections": [
                 {
                   "name": "NAC Breda",
-                  "odds": 1.43
+                  "odds": 1.32
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.95
+                  "odds": 4.15
                 },
                 {
                   "name": "Roda",
-                  "odds": 4.8
+                  "odds": 5.5
                 }
               ]
             },
@@ -3045,15 +2942,15 @@
               "selections": [
                 {
                   "name": "NAC Breda lub remis",
-                  "odds": 1.11
+                  "odds": 1.07
                 },
                 {
                   "name": "NAC Breda lub Roda",
-                  "odds": 1.14
+                  "odds": 1.11
                 },
                 {
                   "name": "Remis lub Roda",
-                  "odds": 2.28
+                  "odds": 2.55
                 }
               ]
             },
@@ -3062,28 +2959,28 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.14
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 3.85
-                },
-                {
                   "name": "Powyżej 2,5",
-                  "odds": 1.49
+                  "odds": 1.44
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 2.13
+                  "odds": 2.15
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 2.22
+                  "odds": 2.08
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.45
+                  "odds": 1.47
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 3.23
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.18
                 }
               ]
             },
@@ -3092,28 +2989,28 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.08
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 4.75
-                },
-                {
                   "name": "Powyżej 1,5",
-                  "odds": 1.46
+                  "odds": 1.38
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.2
+                  "odds": 2.4
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.37
+                  "odds": 2.15
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.39
+                  "odds": 1.48
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 3.7
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.15
                 }
               ]
             },
@@ -3123,23 +3020,23 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.44
+                  "odds": 1.51
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.25
+                  "odds": 2.1
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.98
+                  "odds": 3.27
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.24
+                  "odds": 1.2
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 5.75
+                  "odds": 5.0
                 },
                 {
                   "name": "Poniżej 2,5",
@@ -3153,31 +3050,31 @@
               "selections": [
                 {
                   "name": "NAC Breda (-2)",
-                  "odds": 3.9
+                  "odds": 3.25
                 },
                 {
                   "name": "Remis (NAC Breda -2)",
-                  "odds": 4.1
+                  "odds": 3.85
                 },
                 {
                   "name": "Roda (+2)",
-                  "odds": 1.47
+                  "odds": 1.58
                 },
                 {
                   "name": "NAC Breda (-1)",
-                  "odds": 2.2
+                  "odds": 1.93
                 },
                 {
                   "name": "Remis (NAC Breda -1)",
-                  "odds": 3.5
+                  "odds": 3.45
                 },
                 {
                   "name": "Roda (+1)",
-                  "odds": 2.28
+                  "odds": 2.55
                 },
                 {
                   "name": "NAC Breda (+1)",
-                  "odds": 1.11
+                  "odds": 1.07
                 },
                 {
                   "name": "Remis (NAC Breda +1)",
@@ -3185,7 +3082,7 @@
                 },
                 {
                   "name": "Roda (-1)",
-                  "odds": 10.25
+                  "odds": 11.25
                 }
               ]
             }
@@ -3216,15 +3113,15 @@
               "selections": [
                 {
                   "name": "MVV Maastricht",
-                  "odds": 1.98
+                  "odds": 2.05
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.25
+                  "odds": 3.15
                 },
                 {
                   "name": "FC Oss",
-                  "odds": 2.87
+                  "odds": 2.68
                 }
               ]
             },
@@ -3234,15 +3131,15 @@
               "selections": [
                 {
                   "name": "MVV Maastricht lub remis",
-                  "odds": 1.29
+                  "odds": 1.31
                 },
                 {
                   "name": "MVV Maastricht lub FC Oss",
-                  "odds": 1.22
+                  "odds": 1.2
                 },
                 {
                   "name": "Remis lub FC Oss",
-                  "odds": 1.57
+                  "odds": 1.51
                 }
               ]
             },
@@ -3252,27 +3149,27 @@
               "selections": [
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.17
+                  "odds": 1.16
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 3.48
+                  "odds": 3.35
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 1.61
+                  "odds": 1.58
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.93
+                  "odds": 1.89
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 2.45
+                  "odds": 2.38
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.37
+                  "odds": 1.35
                 }
               ]
             },
@@ -3282,27 +3179,27 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.17
+                  "odds": 1.18
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 3.53
+                  "odds": 3.45
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.85
+                  "odds": 1.89
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.67
+                  "odds": 1.63
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 3.43
+                  "odds": 3.55
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.18
+                  "odds": 1.16
                 }
               ]
             },
@@ -3312,27 +3209,27 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.27
+                  "odds": 1.25
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.85
+                  "odds": 2.93
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.28
+                  "odds": 2.2
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.43
+                  "odds": 1.46
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 4.5
+                  "odds": 4.35
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.09
+                  "odds": 1.1
                 }
               ]
             },
@@ -3350,31 +3247,31 @@
                 },
                 {
                   "name": "FC Oss (+2)",
-                  "odds": 1.18
+                  "odds": 1.15
                 },
                 {
                   "name": "MVV Maastricht (-1)",
-                  "odds": 3.6
+                  "odds": 3.73
                 },
                 {
                   "name": "Remis (MVV Maastricht -1)",
-                  "odds": 3.75
+                  "odds": 3.73
                 },
                 {
                   "name": "FC Oss (+1)",
-                  "odds": 1.57
+                  "odds": 1.51
                 },
                 {
                   "name": "MVV Maastricht (+1)",
-                  "odds": 1.29
+                  "odds": 1.31
                 },
                 {
                   "name": "Remis (MVV Maastricht +1)",
-                  "odds": 4.35
+                  "odds": 4.1
                 },
                 {
                   "name": "FC Oss (-1)",
-                  "odds": 5.6
+                  "odds": 5.1
                 }
               ]
             }
@@ -3405,15 +3302,15 @@
               "selections": [
                 {
                   "name": "Dordrecht",
-                  "odds": 2.38
+                  "odds": 2.22
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.28
+                  "odds": 3.25
                 },
                 {
                   "name": "Den Bosch",
-                  "odds": 2.3
+                  "odds": 2.37
                 }
               ]
             },
@@ -3423,11 +3320,11 @@
               "selections": [
                 {
                   "name": "Dordrecht lub remis",
-                  "odds": 1.43
+                  "odds": 1.4
                 },
                 {
                   "name": "Dordrecht lub Den Bosch",
-                  "odds": 1.21
+                  "odds": 1.19
                 },
                 {
                   "name": "Remis lub Den Bosch",
@@ -3441,7 +3338,7 @@
               "selections": [
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 1.47
+                  "odds": 1.43
                 },
                 {
                   "name": "Poniżej 2,5",
@@ -3449,7 +3346,7 @@
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 2.13
+                  "odds": 2.05
                 },
                 {
                   "name": "Poniżej 3,5",
@@ -3457,7 +3354,7 @@
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 3.4
+                  "odds": 3.2
                 },
                 {
                   "name": "Poniżej 4,5",
@@ -3471,27 +3368,27 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.17
+                  "odds": 1.16
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 3.48
+                  "odds": 3.58
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.87
+                  "odds": 1.83
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.65
+                  "odds": 1.69
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 3.5
+                  "odds": 3.4
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.17
+                  "odds": 1.18
                 }
               ]
             },
@@ -3530,12 +3427,24 @@
               "suspended": false,
               "selections": [
                 {
+                  "name": "Dordrecht (-2)",
+                  "odds": 7.75
+                },
+                {
+                  "name": "Remis (Dordrecht -2)",
+                  "odds": 5.4
+                },
+                {
+                  "name": "Den Bosch (+2)",
+                  "odds": 1.13
+                },
+                {
                   "name": "Dordrecht (-1)",
-                  "odds": 4.25
+                  "odds": 4.0
                 },
                 {
                   "name": "Remis (Dordrecht -1)",
-                  "odds": 4.15
+                  "odds": 4.0
                 },
                 {
                   "name": "Den Bosch (+1)",
@@ -3543,27 +3452,15 @@
                 },
                 {
                   "name": "Dordrecht (+1)",
-                  "odds": 1.43
+                  "odds": 1.4
                 },
                 {
                   "name": "Remis (Dordrecht +1)",
-                  "odds": 4.15
+                  "odds": 4.05
                 },
                 {
                   "name": "Den Bosch (-1)",
                   "odds": 4.2
-                },
-                {
-                  "name": "Dordrecht (+2)",
-                  "odds": 1.13
-                },
-                {
-                  "name": "Remis (Dordrecht +2)",
-                  "odds": 5.75
-                },
-                {
-                  "name": "Den Bosch (-2)",
-                  "odds": 8.25
                 }
               ]
             }
@@ -3594,15 +3491,15 @@
               "selections": [
                 {
                   "name": "De Graafschap",
-                  "odds": 3.65
+                  "odds": 3.9
                 },
                 {
                   "name": "Remis ",
-                  "odds": 4.0
+                  "odds": 4.15
                 },
                 {
                   "name": "Heracles",
-                  "odds": 1.57
+                  "odds": 1.46
                 }
               ]
             },
@@ -3612,15 +3509,15 @@
               "selections": [
                 {
                   "name": "De Graafschap lub remis",
-                  "odds": 1.98
+                  "odds": 2.12
                 },
                 {
                   "name": "De Graafschap lub Heracles",
-                  "odds": 1.15
+                  "odds": 1.12
                 },
                 {
                   "name": "Remis lub Heracles",
-                  "odds": 1.19
+                  "odds": 1.15
                 }
               ]
             },
@@ -3630,15 +3527,15 @@
               "selections": [
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 1.25
+                  "odds": 1.22
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 2.95
+                  "odds": 2.93
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 1.65
+                  "odds": 1.6
                 },
                 {
                   "name": "Poniżej 3,5",
@@ -3646,11 +3543,11 @@
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 2.43
+                  "odds": 2.3
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.37
+                  "odds": 1.38
                 }
               ]
             },
@@ -3660,27 +3557,27 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.2
+                  "odds": 1.23
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 3.23
+                  "odds": 3.08
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.0
+                  "odds": 2.08
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.56
+                  "odds": 1.51
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 3.83
+                  "odds": 4.05
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.14
+                  "odds": 1.12
                 }
               ]
             },
@@ -3690,27 +3587,27 @@
               "selections": [
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.35
+                  "odds": 1.3
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.52
+                  "odds": 2.68
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.07
+                  "odds": 1.94
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.53
+                  "odds": 1.6
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 3.48
+                  "odds": 3.23
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.17
+                  "odds": 1.2
                 }
               ]
             },
@@ -3720,7 +3617,7 @@
               "selections": [
                 {
                   "name": "De Graafschap (-1)",
-                  "odds": 6.75
+                  "odds": 7.25
                 },
                 {
                   "name": "Remis (De Graafschap -1)",
@@ -3728,31 +3625,31 @@
                 },
                 {
                   "name": "Heracles (+1)",
-                  "odds": 1.19
+                  "odds": 1.15
                 },
                 {
                   "name": "De Graafschap (+1)",
-                  "odds": 1.98
+                  "odds": 2.12
                 },
                 {
                   "name": "Remis (De Graafschap +1)",
-                  "odds": 3.95
+                  "odds": 3.83
                 },
                 {
                   "name": "Heracles (-1)",
-                  "odds": 2.37
+                  "odds": 2.13
                 },
                 {
                   "name": "De Graafschap (+2)",
-                  "odds": 1.4
+                  "odds": 1.46
                 },
                 {
                   "name": "Remis (De Graafschap +2)",
-                  "odds": 4.6
+                  "odds": 4.35
                 },
                 {
                   "name": "Heracles (-2)",
-                  "odds": 4.0
+                  "odds": 3.53
                 }
               ]
             }
@@ -3783,15 +3680,15 @@
               "selections": [
                 {
                   "name": "Volendam",
-                  "odds": 1.69
+                  "odds": 1.52
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.85
+                  "odds": 3.98
                 },
                 {
                   "name": "Emmen",
-                  "odds": 3.25
+                  "odds": 3.68
                 }
               ]
             },
@@ -3801,15 +3698,15 @@
               "selections": [
                 {
                   "name": "Volendam lub remis",
-                  "odds": 1.23
+                  "odds": 1.17
                 },
                 {
                   "name": "Volendam lub Emmen",
-                  "odds": 1.16
+                  "odds": 1.13
                 },
                 {
                   "name": "Remis lub Emmen",
-                  "odds": 1.83
+                  "odds": 2.0
                 }
               ]
             },
@@ -3819,27 +3716,27 @@
               "selections": [
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 1.24
+                  "odds": 1.22
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 3.0
+                  "odds": 2.92
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 1.63
+                  "odds": 1.6
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.9
+                  "odds": 1.86
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 2.38
+                  "odds": 2.32
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.39
+                  "odds": 1.37
                 }
               ]
             },
@@ -3849,27 +3746,27 @@
               "selections": [
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.38
+                  "odds": 1.33
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.42
+                  "odds": 2.58
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.15
+                  "odds": 2.0
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.48
+                  "odds": 1.56
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 3.68
+                  "odds": 3.37
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.15
+                  "odds": 1.19
                 }
               ]
             },
@@ -3879,27 +3776,27 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.17
+                  "odds": 1.21
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 3.5
+                  "odds": 3.2
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.86
+                  "odds": 2.0
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.66
+                  "odds": 1.56
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 3.47
+                  "odds": 3.85
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.17
+                  "odds": 1.14
                 }
               ]
             },
@@ -3909,39 +3806,39 @@
               "selections": [
                 {
                   "name": "Volendam (-2)",
-                  "odds": 4.5
+                  "odds": 3.78
                 },
                 {
                   "name": "Remis (Volendam -2)",
-                  "odds": 4.85
+                  "odds": 4.45
                 },
                 {
                   "name": "Emmen (+2)",
-                  "odds": 1.33
+                  "odds": 1.41
                 },
                 {
                   "name": "Volendam (-1)",
-                  "odds": 2.6
+                  "odds": 2.27
                 },
                 {
                   "name": "Remis (Volendam -1)",
-                  "odds": 4.05
+                  "odds": 3.85
                 },
                 {
                   "name": "Emmen (+1)",
-                  "odds": 1.83
+                  "odds": 2.0
                 },
                 {
                   "name": "Volendam (+1)",
-                  "odds": 1.23
+                  "odds": 1.17
                 },
                 {
                   "name": "Remis (Volendam +1)",
-                  "odds": 5.1
+                  "odds": 5.25
                 },
                 {
                   "name": "Emmen (-1)",
-                  "odds": 5.9
+                  "odds": 6.6
                 }
               ]
             }
@@ -3972,15 +3869,15 @@
               "selections": [
                 {
                   "name": "Aarau",
-                  "odds": 3.6
+                  "odds": 3.68
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.6
+                  "odds": 3.7
                 },
                 {
                   "name": "Winterthur",
-                  "odds": 1.71
+                  "odds": 1.67
                 }
               ]
             },
@@ -3990,15 +3887,15 @@
               "selections": [
                 {
                   "name": "Aarau lub remis",
-                  "odds": 1.89
+                  "odds": 1.93
                 },
                 {
                   "name": "Aarau lub Winterthur",
-                  "odds": 1.21
+                  "odds": 1.2
                 },
                 {
                   "name": "Remis lub Winterthur",
-                  "odds": 1.22
+                  "odds": 1.21
                 }
               ]
             },
@@ -4020,7 +3917,7 @@
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 2.32
+                  "odds": 2.33
                 },
                 {
                   "name": "Powyżej 3,5",
@@ -4036,7 +3933,7 @@
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.21
+                  "odds": 1.22
                 },
                 {
                   "name": "Powyżej 5,5",
@@ -4054,23 +3951,23 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.29
+                  "odds": 1.3
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 3.15
+                  "odds": 3.08
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.35
+                  "odds": 2.38
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.44
+                  "odds": 1.43
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 6.25
+                  "odds": 6.5
                 },
                 {
                   "name": "Poniżej 2,5",
@@ -4088,23 +3985,23 @@
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 6.1
+                  "odds": 6.25
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.56
+                  "odds": 1.55
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.08
+                  "odds": 2.12
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.83
+                  "odds": 2.78
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.34
+                  "odds": 1.35
                 }
               ]
             }
@@ -4135,15 +4032,15 @@
               "selections": [
                 {
                   "name": "Bayern Monachium",
-                  "odds": 1.3
+                  "odds": 1.24
                 },
                 {
                   "name": "Remis ",
-                  "odds": 6.1
+                  "odds": 6.9
                 },
                 {
                   "name": "Werder",
-                  "odds": 7.25
+                  "odds": 8.5
                 }
               ]
             },
@@ -4153,7 +4050,7 @@
               "selections": [
                 {
                   "name": "Werder",
-                  "odds": 5.75
+                  "odds": 7.0
                 }
               ]
             },
@@ -4163,15 +4060,15 @@
               "selections": [
                 {
                   "name": "Bayern Monachium lub remis",
-                  "odds": 1.09
+                  "odds": 1.07
                 },
                 {
                   "name": "Bayern Monachium lub Werder",
-                  "odds": 1.12
+                  "odds": 1.09
                 },
                 {
                   "name": "Remis lub Werder",
-                  "odds": 3.32
+                  "odds": 3.83
                 }
               ]
             },
@@ -4195,43 +4092,43 @@
               "selections": [
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.21
+                  "odds": 1.16
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 3.8
+                  "odds": 4.4
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 1.67
+                  "odds": 1.52
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 2.03
+                  "odds": 2.3
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 2.65
+                  "odds": 2.3
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.41
+                  "odds": 1.53
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 4.55
+                  "odds": 3.83
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.15
+                  "odds": 1.21
                 },
                 {
                   "name": "Powyżej 5,5",
-                  "odds": 7.5
+                  "odds": 6.5
                 },
                 {
                   "name": "Poniżej 5,5",
-                  "odds": 1.04
+                  "odds": 1.07
                 }
               ]
             },
@@ -4241,31 +4138,31 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.38
+                  "odds": 1.39
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.83
+                  "odds": 2.77
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.72
+                  "odds": 2.78
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.38
+                  "odds": 1.37
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 7.75
+                  "odds": 8.25
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.08
+                  "odds": 1.07
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 10.0
+                  "odds": 10.25
                 },
                 {
                   "name": "Poniżej 3,5",
@@ -4300,15 +4197,15 @@
               "selections": [
                 {
                   "name": "Queens Park FC",
-                  "odds": 4.55
+                  "odds": 4.8
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.47
+                  "odds": 3.58
                 },
                 {
                   "name": "Raith",
-                  "odds": 1.69
+                  "odds": 1.63
                 }
               ]
             },
@@ -4318,15 +4215,15 @@
               "selections": [
                 {
                   "name": "Queens Park FC lub remis",
-                  "odds": 2.0
+                  "odds": 2.1
                 },
                 {
                   "name": "Queens Park FC lub Raith",
-                  "odds": 1.25
+                  "odds": 1.23
                 },
                 {
                   "name": "Remis lub Raith",
-                  "odds": 1.17
+                  "odds": 1.16
                 }
               ]
             },
@@ -4348,7 +4245,7 @@
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.92
+                  "odds": 2.9
                 },
                 {
                   "name": "Powyżej 2,5",
@@ -4360,7 +4257,7 @@
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 3.4
+                  "odds": 3.42
                 },
                 {
                   "name": "Poniżej 3,5",
@@ -4390,23 +4287,23 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.61
+                  "odds": 1.65
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.1
+                  "odds": 2.03
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 3.8
+                  "odds": 3.98
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.2
+                  "odds": 1.18
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 15.0
+                  "odds": 16.5
                 },
                 {
                   "name": "Poniżej 2,5",
@@ -4428,31 +4325,31 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.19
+                  "odds": 1.18
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 4.3
+                  "odds": 4.45
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.9
+                  "odds": 1.86
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.74
+                  "odds": 1.78
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 3.98
+                  "odds": 3.85
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.21
+                  "odds": 1.22
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 7.0
+                  "odds": 6.75
                 },
                 {
                   "name": "Poniżej 3,5",
@@ -4495,7 +4392,7 @@
               "selections": [
                 {
                   "name": "Hellas Verona",
-                  "odds": 1.76
+                  "odds": 1.75
                 },
                 {
                   "name": "Remis ",
@@ -4503,7 +4400,7 @@
                 },
                 {
                   "name": "Cremonese",
-                  "odds": 4.1
+                  "odds": 4.15
                 }
               ]
             },
@@ -4513,7 +4410,7 @@
               "selections": [
                 {
                   "name": "Hellas Verona lub remis",
-                  "odds": 1.21
+                  "odds": 1.2
                 },
                 {
                   "name": "Verona lub Cremonese",
@@ -4521,7 +4418,7 @@
                 },
                 {
                   "name": "Remis lub Cremonese",
-                  "odds": 1.74
+                  "odds": 1.75
                 }
               ]
             },
@@ -4535,7 +4432,7 @@
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 6.25
+                  "odds": 7.0
                 },
                 {
                   "name": "Powyżej 1,5",
@@ -4543,7 +4440,7 @@
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 3.28
+                  "odds": 3.48
                 },
                 {
                   "name": "Powyżej 2,5",
@@ -4555,15 +4452,15 @@
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 2.78
+                  "odds": 2.82
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.28
+                  "odds": 1.31
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 5.0
+                  "odds": 4.9
                 },
                 {
                   "name": "Poniżej 4,5",
@@ -4599,27 +4496,27 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.13
+                  "odds": 1.12
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 4.25
+                  "odds": 4.35
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.78
+                  "odds": 1.75
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.8
+                  "odds": 1.82
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 3.35
+                  "odds": 3.42
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.19
+                  "odds": 1.21
                 },
                 {
                   "name": "Powyżej 3,5",
@@ -4645,11 +4542,11 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.39
+                  "odds": 1.38
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.5
+                  "odds": 2.53
                 },
                 {
                   "name": "Powyżej 1,5",
@@ -4665,7 +4562,7 @@
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.04
+                  "odds": 1.03
                 },
                 {
                   "name": "Powyżej 3,5",
@@ -4704,15 +4601,15 @@
               "selections": [
                 {
                   "name": "Lecce",
-                  "odds": 9.5
+                  "odds": 9.25
                 },
                 {
                   "name": "Remis ",
-                  "odds": 6.0
+                  "odds": 5.9
                 },
                 {
                   "name": "Inter Mediolan",
-                  "odds": 1.25
+                  "odds": 1.26
                 }
               ]
             },
@@ -4722,7 +4619,7 @@
               "selections": [
                 {
                   "name": "Lecce",
-                  "odds": 8.25
+                  "odds": 8.0
                 }
               ]
             },
@@ -4732,11 +4629,11 @@
               "selections": [
                 {
                   "name": "Lecce lub remis",
-                  "odds": 3.7
+                  "odds": 3.63
                 },
                 {
                   "name": "Lecce lub Inter",
-                  "odds": 1.11
+                  "odds": 1.12
                 },
                 {
                   "name": "Remis lub Inter Mediolan",
@@ -4762,35 +4659,35 @@
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 5.1
+                  "odds": 5.0
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 1.45
+                  "odds": 1.46
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 2.57
+                  "odds": 2.55
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 2.12
+                  "odds": 2.15
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.64
+                  "odds": 1.63
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 3.45
+                  "odds": 3.5
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.27
+                  "odds": 1.26
                 },
                 {
                   "name": "Powyżej 5,5",
-                  "odds": 5.9
+                  "odds": 6.0
                 },
                 {
                   "name": "Poniżej 5,5",
@@ -4826,7 +4723,7 @@
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 4.35
+                  "odds": 4.3
                 },
                 {
                   "name": "Poniżej 1,5",
@@ -4834,7 +4731,7 @@
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 19.25
+                  "odds": 19.0
                 },
                 {
                   "name": "Poniżej 2,5",
@@ -4852,39 +4749,39 @@
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 10.75
+                  "odds": 10.5
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.3
+                  "odds": 1.31
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 3.1
+                  "odds": 3.05
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 1.94
+                  "odds": 1.97
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.74
+                  "odds": 1.73
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 3.3
+                  "odds": 3.35
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.27
+                  "odds": 1.26
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 5.9
+                  "odds": 6.0
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.09
+                  "odds": 1.08
                 }
               ]
             }
@@ -4915,15 +4812,15 @@
               "selections": [
                 {
                   "name": "Clermont Foot",
-                  "odds": 3.12
+                  "odds": 3.32
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.13
+                  "odds": 3.17
                 },
                 {
                   "name": "Red Star",
-                  "odds": 2.0
+                  "odds": 1.91
                 }
               ]
             },
@@ -4955,27 +4852,27 @@
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.3
+                  "odds": 1.29
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.85
+                  "odds": 2.9
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 1.95
+                  "odds": 1.92
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.65
+                  "odds": 1.67
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 3.25
+                  "odds": 3.18
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.23
+                  "odds": 1.24
                 },
                 {
                   "name": "Powyżej 4,5",
@@ -4993,7 +4890,7 @@
               "selections": [
                 {
                   "name": "Clermont Foot lub remis",
-                  "odds": 1.63
+                  "odds": 1.69
                 },
                 {
                   "name": "Clermont Foot lub Red Star",
@@ -5001,7 +4898,7 @@
                 },
                 {
                   "name": "Remis lub Red Star",
-                  "odds": 1.28
+                  "odds": 1.25
                 }
               ]
             },
@@ -5025,23 +4922,23 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.41
+                  "odds": 1.43
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.55
+                  "odds": 2.48
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.85
+                  "odds": 2.95
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.3
+                  "odds": 1.28
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 9.25
+                  "odds": 9.75
                 },
                 {
                   "name": "Poniżej 2,5",
@@ -5055,27 +4952,27 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.24
+                  "odds": 1.22
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 3.55
+                  "odds": 3.75
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.13
+                  "odds": 2.05
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.54
+                  "odds": 1.59
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 5.1
+                  "odds": 4.75
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.13
+                  "odds": 1.15
                 }
               ]
             }
@@ -5488,11 +5385,11 @@
               "selections": [
                 {
                   "name": "Stade Bordelais",
-                  "odds": 13.25
+                  "odds": 13.5
                 },
                 {
                   "name": "Remis ",
-                  "odds": 6.4
+                  "odds": 6.5
                 },
                 {
                   "name": "Lorient",
@@ -5566,7 +5463,7 @@
               "selections": [
                 {
                   "name": "Stade Bordelais lub remis",
-                  "odds": 5.25
+                  "odds": 5.4
                 },
                 {
                   "name": "Stade Bordelais lub Lorient",
@@ -5619,11 +5516,11 @@
               "selections": [
                 {
                   "name": "US Oberlauterbach-Eberbach",
-                  "odds": 23.0
+                  "odds": 17.5
                 },
                 {
                   "name": "Remis ",
-                  "odds": 9.5
+                  "odds": 11.25
                 },
                 {
                   "name": "Strasbourg",
@@ -5650,44 +5547,12 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 3,5",
-                  "odds": 1.18
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 3.63
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 1.45
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 2.32
-                },
-                {
                   "name": "Powyżej 5,5",
-                  "odds": 1.93
+                  "odds": 1.61
                 },
                 {
                   "name": "Poniżej 5,5",
-                  "odds": 1.66
-                },
-                {
-                  "name": "Powyżej 6,5",
-                  "odds": 2.73
-                },
-                {
-                  "name": "Poniżej 6,5",
-                  "odds": 1.32
-                },
-                {
-                  "name": "Powyżej 7,5",
-                  "odds": 4.0
-                },
-                {
-                  "name": "Poniżej 7,5",
-                  "odds": 1.15
+                  "odds": 1.8
                 }
               ]
             },
@@ -5702,6 +5567,84 @@
                 {
                   "name": "Nie",
                   "odds": 8.0
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - US Oberlauterbach-Eberbach",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 0,5",
+                  "odds": 2.77
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 1.24
+                },
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 7.25
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 125.0
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - Strasbourg",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 1.38
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 2.52
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 1.79
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.78
+                },
+                {
+                  "name": "Powyżej 6,5",
+                  "odds": 2.5
+                },
+                {
+                  "name": "Poniżej 6,5",
+                  "odds": 1.39
+                }
+              ]
+            },
+            {
+              "name": "Handicap",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "US Oberlauterbach-Eberbach (+3)",
+                  "odds": 6.25
+                },
+                {
+                  "name": "Remis (US Oberlauterbach-Eberbach +3)",
+                  "odds": 6.1
+                },
+                {
+                  "name": "US Oberlauterbach-Eberbach (+7)",
+                  "odds": 1.31
+                },
+                {
+                  "name": "Remis (US Oberlauterbach-Eberbach +7)",
+                  "odds": 6.75
+                },
+                {
+                  "name": "Strasbourg (-7)",
+                  "odds": 4.4
                 }
               ]
             }
@@ -5732,15 +5675,15 @@
               "selections": [
                 {
                   "name": "Cambridge United",
-                  "odds": 2.08
+                  "odds": 2.15
                 },
                 {
                   "name": "Remis ",
-                  "odds": 3.15
+                  "odds": 3.03
                 },
                 {
                   "name": "Stevenage",
-                  "odds": 3.3
+                  "odds": 3.25
                 }
               ]
             },
@@ -5754,11 +5697,11 @@
                 },
                 {
                   "name": "Cambridge Utd lub Stevenage",
-                  "odds": 1.29
+                  "odds": 1.31
                 },
                 {
                   "name": "Remis lub Stevenage",
-                  "odds": 1.64
+                  "odds": 1.59
                 }
               ]
             },
@@ -5768,43 +5711,43 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.05
+                  "odds": 1.07
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 6.6
+                  "odds": 6.0
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.34
+                  "odds": 1.42
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.83
+                  "odds": 2.55
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.05
+                  "odds": 2.28
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.63
+                  "odds": 1.51
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 3.53
+                  "odds": 4.05
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.22
+                  "odds": 1.17
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 6.25
+                  "odds": 7.0
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.07
+                  "odds": 1.04
                 }
               ]
             },
@@ -5814,39 +5757,39 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.26
+                  "odds": 1.31
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 3.45
+                  "odds": 3.08
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.23
+                  "odds": 2.45
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.54
+                  "odds": 1.44
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 5.4
+                  "odds": 6.4
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.13
+                  "odds": 1.1
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 8.25
+                  "odds": 8.75
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.02
+                  "odds": 1.01
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 9.75
+                  "odds": 10.0
                 },
                 {
                   "name": "Poniżej 4,5",
@@ -5860,31 +5803,31 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.44
+                  "odds": 1.49
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 2.48
+                  "odds": 2.35
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 3.05
+                  "odds": 3.28
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.29
+                  "odds": 1.26
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 9.75
+                  "odds": 11.25
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.05
+                  "odds": 1.04
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 9.5
+                  "odds": 9.75
                 },
                 {
                   "name": "Poniżej 3,5",
@@ -6136,15 +6079,15 @@
               "selections": [
                 {
                   "name": "CA Pontarlier",
-                  "odds": 7.25
+                  "odds": 7.75
                 },
                 {
                   "name": "Remis ",
-                  "odds": 4.45
+                  "odds": 4.5
                 },
                 {
                   "name": "Saint-Etienne",
-                  "odds": 1.29
+                  "odds": 1.27
                 }
               ]
             },
@@ -6214,15 +6157,15 @@
               "selections": [
                 {
                   "name": "CA Pontarlier lub remis",
-                  "odds": 2.98
+                  "odds": 3.08
                 },
                 {
                   "name": "Pontarlier lub Saint-Etienne",
-                  "odds": 1.13
+                  "odds": 1.12
                 },
                 {
                   "name": "Remis lub Saint-Etienne",
-                  "odds": 1.07
+                  "odds": 1.06
                 }
               ]
             },
@@ -6232,23 +6175,23 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.79
+                  "odds": 1.83
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 1.79
+                  "odds": 1.75
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 4.5
+                  "odds": 4.65
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.11
+                  "odds": 1.1
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 24.0
+                  "odds": 26.0
                 },
                 {
                   "name": "Poniżej 2,5",
@@ -6261,28 +6204,28 @@
               "suspended": false,
               "selections": [
                 {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.08
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 7.25
-                },
-                {
                   "name": "Powyżej 1,5",
-                  "odds": 1.45
+                  "odds": 1.43
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.33
+                  "odds": 2.37
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.45
+                  "odds": 2.4
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.44
+                  "odds": 1.46
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 4.1
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.14
                 }
               ]
             }
@@ -6313,7 +6256,7 @@
               "selections": [
                 {
                   "name": "West Bromwich Albion",
-                  "odds": 2.05
+                  "odds": 2.0
                 },
                 {
                   "name": "Remis ",
@@ -6321,7 +6264,7 @@
                 },
                 {
                   "name": "Sheffield United",
-                  "odds": 3.37
+                  "odds": 3.45
                 }
               ]
             },
@@ -6331,7 +6274,7 @@
               "selections": [
                 {
                   "name": "West Bromwich Albion lub remis",
-                  "odds": 1.28
+                  "odds": 1.27
                 },
                 {
                   "name": "West Bromwich lub Sheffield Utd",
@@ -6339,7 +6282,7 @@
                 },
                 {
                   "name": "Remis lub Sheffield United",
-                  "odds": 1.66
+                  "odds": 1.68
                 }
               ]
             },
@@ -6353,43 +6296,43 @@
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 6.75
+                  "odds": 6.9
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 1.32
+                  "odds": 1.31
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 2.92
+                  "odds": 2.98
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 2.02
+                  "odds": 1.98
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.66
+                  "odds": 1.68
                 },
                 {
                   "name": "Powyżej 3,5",
-                  "odds": 3.42
+                  "odds": 3.33
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.24
+                  "odds": 1.25
                 },
                 {
                   "name": "Powyżej 4,5",
-                  "odds": 6.0
+                  "odds": 5.9
                 },
                 {
                   "name": "Poniżej 4,5",
-                  "odds": 1.07
+                  "odds": 1.08
                 },
                 {
                   "name": "Powyżej 5,5",
-                  "odds": 8.75
+                  "odds": 8.5
                 },
                 {
                   "name": "Poniżej 5,5",
@@ -6417,27 +6360,27 @@
               "selections": [
                 {
                   "name": "Powyżej 0,5",
-                  "odds": 1.25
+                  "odds": 1.23
                 },
                 {
                   "name": "Poniżej 0,5",
-                  "odds": 3.58
+                  "odds": 3.7
                 },
                 {
                   "name": "Powyżej 1,5",
-                  "odds": 2.17
+                  "odds": 2.12
                 },
                 {
                   "name": "Poniżej 1,5",
-                  "odds": 1.57
+                  "odds": 1.6
                 },
                 {
                   "name": "Powyżej 2,5",
-                  "odds": 5.1
+                  "odds": 4.85
                 },
                 {
                   "name": "Poniżej 2,5",
-                  "odds": 1.14
+                  "odds": 1.15
                 },
                 {
                   "name": "Powyżej 3,5",
@@ -6445,7 +6388,7 @@
                 },
                 {
                   "name": "Poniżej 3,5",
-                  "odds": 1.02
+                  "odds": 1.03
                 },
                 {
                   "name": "Powyżej 4,5",
@@ -6713,7 +6656,7 @@
       "sport": "tennis",
       "source": "direct_betclic",
       "stale": false,
-      "event_count": 7,
+      "event_count": 5,
       "stale_event_ids": [],
       "summary_only_event_ids": [],
       "discovery": {
@@ -6755,181 +6698,137 @@
               "selections": [
                 {
                   "name": "Pedro Boscardin Dias",
-                  "odds": 1.45
+                  "odds": 6.25
                 },
                 {
                   "name": "Nicolas Kicker",
-                  "odds": 2.15
+                  "odds": 1.01
                 }
               ]
             },
             {
-              "name": "1. set - Gem 1 - Zwycięzca",
+              "name": "3. set - Gem 4 - Zwycięzca",
               "suspended": false,
               "selections": [
                 {
                   "name": "Pedro Boscardin Dias",
-                  "odds": 1.2
+                  "odds": 1.38
                 },
                 {
                   "name": "Nicolas Kicker",
-                  "odds": 2.9
+                  "odds": 2.2
                 }
               ]
             },
             {
-              "name": "1. set - Gem 2 - Zwycięzca",
+              "name": "3. set - Gem 5 - Zwycięzca",
               "suspended": false,
               "selections": [
                 {
                   "name": "Pedro Boscardin Dias",
-                  "odds": 1.2
-                },
-                {
-                  "name": "Nicolas Kicker",
-                  "odds": 2.9
-                }
-              ]
-            },
-            {
-              "name": "Wynik w setach",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "2 - 0",
-                  "odds": 2.1
-                },
-                {
-                  "name": "0 - 2",
                   "odds": 3.8
                 },
                 {
-                  "name": "2 - 1",
-                  "odds": 3.8
-                },
-                {
-                  "name": "1 - 2",
-                  "odds": 3.9
+                  "name": "Nicolas Kicker",
+                  "odds": 1.09
                 }
               ]
             },
             {
-              "name": "1. set - Gem 1 - Punkt 6 - Zwycięzca",
+              "name": "3. set - Gem 4 - Punkt 2 - Zwycięzca",
               "suspended": false,
               "selections": [
                 {
                   "name": "Pedro Boscardin Dias",
-                  "odds": 2.05
+                  "odds": 1.55
                 },
                 {
                   "name": "Nicolas Kicker",
-                  "odds": 1.45
+                  "odds": 1.87
                 }
               ]
             },
             {
-              "name": "1. set - Gem 2 - Punkt 1 - Zwycięzca",
+              "name": "3. set - Gem 4 - Punkt 3 - Zwycięzca",
               "suspended": false,
               "selections": [
                 {
                   "name": "Pedro Boscardin Dias",
-                  "odds": 1.42
+                  "odds": 1.55
                 },
                 {
                   "name": "Nicolas Kicker",
-                  "odds": 2.1
+                  "odds": 1.87
                 }
               ]
             },
             {
-              "name": "1. set - Gem 2 - Punkt 2 - Zwycięzca",
+              "name": "3. set - Gem 4 - Punkt 4 - Zwycięzca",
               "suspended": false,
               "selections": [
                 {
                   "name": "Pedro Boscardin Dias",
-                  "odds": 1.42
+                  "odds": 1.53
                 },
                 {
                   "name": "Nicolas Kicker",
-                  "odds": 2.1
+                  "odds": 1.9
                 }
               ]
             },
             {
-              "name": "1. set - Gem 2 - Punkt 3 - Zwycięzca",
+              "name": "3. set - Gem 5 - Punkt 1 - Zwycięzca",
               "suspended": false,
               "selections": [
                 {
                   "name": "Pedro Boscardin Dias",
-                  "odds": 1.42
+                  "odds": 2.3
                 },
                 {
                   "name": "Nicolas Kicker",
-                  "odds": 2.1
+                  "odds": 1.35
                 }
               ]
             },
             {
-              "name": "1. set - Gem 2 - Punkt 4 - Zwycięzca",
+              "name": "3. set - Gem 5 - Punkt 2 - Zwycięzca",
               "suspended": false,
               "selections": [
                 {
                   "name": "Pedro Boscardin Dias",
-                  "odds": 1.42
+                  "odds": 2.35
                 },
                 {
                   "name": "Nicolas Kicker",
-                  "odds": 2.1
+                  "odds": 1.33
                 }
               ]
             },
             {
-              "name": "Pedro Boscardin Dias wygra seta",
+              "name": "3. set - Gem 5 - Punkt 3 - Zwycięzca",
               "suspended": false,
               "selections": [
                 {
-                  "name": "Tak",
-                  "odds": 1.14
+                  "name": "Pedro Boscardin Dias",
+                  "odds": 2.35
                 },
                 {
-                  "name": "Nie",
-                  "odds": 3.55
+                  "name": "Nicolas Kicker",
+                  "odds": 1.33
                 }
               ]
             },
             {
-              "name": "Nicolas Kicker wygra seta",
+              "name": "3. set - Gem 5 - Punkt 4 - Zwycięzca",
               "suspended": false,
               "selections": [
                 {
-                  "name": "Tak",
-                  "odds": 1.48
+                  "name": "Pedro Boscardin Dias",
+                  "odds": 2.35
                 },
                 {
-                  "name": "Nie",
-                  "odds": 2.05
-                }
-              ]
-            },
-            {
-              "name": "Handicap setowy",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Pedro Boscardin Dias (-1,5)",
-                  "odds": 2.05
-                },
-                {
-                  "name": "Nicolas Kicker (+1.5)",
-                  "odds": 1.48
-                },
-                {
-                  "name": "Pedro Boscardin Dias (+1,5)",
-                  "odds": 1.14
-                },
-                {
-                  "name": "Nicolas Kicker (-1.5)",
-                  "odds": 3.55
+                  "name": "Nicolas Kicker",
+                  "odds": 1.33
                 }
               ]
             }
@@ -6938,8 +6837,8 @@
         {
           "id": 1310819217313939,
           "name": "Alvaro Guillen Meza - Santiago Fa Rodriguez Taverna",
-          "date": "2026-12-18T16:00:00.0000000Z",
-          "date_warsaw": "2026-12-18T17:00:00+01:00",
+          "date": "2026-12-18T16:06:13.0000000Z",
+          "date_warsaw": "2026-12-18T17:06:13+01:00",
           "competition": "Blumenau Challenger",
           "competition_id": 18581,
           "is_live": false,
@@ -6960,25 +6859,155 @@
               "selections": [
                 {
                   "name": "Alvaro Guillen Meza",
-                  "odds": 1.68
+                  "odds": 1.23
                 },
                 {
                   "name": "Santiago Fa Rodriguez Taverna",
-                  "odds": 2.07
+                  "odds": 2.95
                 }
               ]
             },
             {
-              "name": "Alvaro Guillen Meza wygra seta",
+              "name": "2. set - Gem 6 - Zwycięzca",
               "suspended": false,
               "selections": [
                 {
-                  "name": "Tak",
-                  "odds": 1.28
+                  "name": "Alvaro Guillen Meza",
+                  "odds": 1.23
                 },
                 {
-                  "name": "Nie",
-                  "odds": 3.15
+                  "name": "Santiago Fa Rodriguez Taverna",
+                  "odds": 2.75
+                }
+              ]
+            },
+            {
+              "name": "2. set - Gem 7 - Zwycięzca",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Alvaro Guillen Meza",
+                  "odds": 2.35
+                },
+                {
+                  "name": "Santiago Fa Rodriguez Taverna",
+                  "odds": 1.33
+                }
+              ]
+            },
+            {
+              "name": "Wynik w setach",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "2 - 0",
+                  "odds": 1.75
+                },
+                {
+                  "name": "1 - 2",
+                  "odds": 2.95
+                },
+                {
+                  "name": "2 - 1",
+                  "odds": 2.95
+                }
+              ]
+            },
+            {
+              "name": "2. set - Gem 6 - Punkt 2 - Zwycięzca",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Alvaro Guillen Meza",
+                  "odds": 1.45
+                },
+                {
+                  "name": "Santiago Fa Rodriguez Taverna",
+                  "odds": 2.05
+                }
+              ]
+            },
+            {
+              "name": "2. set - Gem 6 - Punkt 3 - Zwycięzca",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Alvaro Guillen Meza",
+                  "odds": 1.45
+                },
+                {
+                  "name": "Santiago Fa Rodriguez Taverna",
+                  "odds": 2.05
+                }
+              ]
+            },
+            {
+              "name": "2. set - Gem 6 - Punkt 4 - Zwycięzca",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Alvaro Guillen Meza",
+                  "odds": 1.45
+                },
+                {
+                  "name": "Santiago Fa Rodriguez Taverna",
+                  "odds": 2.05
+                }
+              ]
+            },
+            {
+              "name": "2. set - Gem 7 - Punkt 1 - Zwycięzca",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Alvaro Guillen Meza",
+                  "odds": 1.9
+                },
+                {
+                  "name": "Santiago Fa Rodriguez Taverna",
+                  "odds": 1.53
+                }
+              ]
+            },
+            {
+              "name": "2. set - Gem 7 - Punkt 2 - Zwycięzca",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Alvaro Guillen Meza",
+                  "odds": 1.95
+                },
+                {
+                  "name": "Santiago Fa Rodriguez Taverna",
+                  "odds": 1.5
+                }
+              ]
+            },
+            {
+              "name": "2. set - Gem 7 - Punkt 3 - Zwycięzca",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Alvaro Guillen Meza",
+                  "odds": 1.95
+                },
+                {
+                  "name": "Santiago Fa Rodriguez Taverna",
+                  "odds": 1.5
+                }
+              ]
+            },
+            {
+              "name": "2. set - Gem 7 - Punkt 4 - Zwycięzca",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Alvaro Guillen Meza",
+                  "odds": 1.95
+                },
+                {
+                  "name": "Santiago Fa Rodriguez Taverna",
+                  "odds": 1.5
                 }
               ]
             },
@@ -6988,33 +7017,11 @@
               "selections": [
                 {
                   "name": "Tak",
-                  "odds": 1.44
+                  "odds": 1.7
                 },
                 {
                   "name": "Nie",
-                  "odds": 2.47
-                }
-              ]
-            },
-            {
-              "name": "Wynik w setach",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "2 - 0",
-                  "odds": 2.48
-                },
-                {
-                  "name": "0 - 2",
-                  "odds": 3.25
-                },
-                {
-                  "name": "2 - 1",
-                  "odds": 4.2
-                },
-                {
-                  "name": "1 - 2",
-                  "odds": 4.8
+                  "odds": 1.75
                 }
               ]
             },
@@ -7024,340 +7031,11 @@
               "selections": [
                 {
                   "name": "Alvaro Guillen Meza (-1,5)",
-                  "odds": 2.48
+                  "odds": 1.75
                 },
                 {
                   "name": "Santiago Fa Rodriguez Taverna (+1.5)",
-                  "odds": 1.44
-                },
-                {
-                  "name": "Alvaro Guillen Meza (+1,5)",
-                  "odds": 1.28
-                },
-                {
-                  "name": "Santiago Fa Rodriguez Taverna (-1.5)",
-                  "odds": 3.25
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": 1309949679374336,
-          "name": "Bruno Fernandez - Luciano Emanuel Ambrogi",
-          "date": "2026-12-18T16:05:00.0000000Z",
-          "date_warsaw": "2026-12-18T17:05:00+01:00",
-          "competition": "La Paz 2 Challenger",
-          "competition_id": 41767,
-          "is_live": false,
-          "teams": [
-            {
-              "name": "Bruno Fernandez",
-              "short": "B. Fernandez"
-            },
-            {
-              "name": "Luciano Emanuel Ambrogi",
-              "short": "L. Ambrogi"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Zwycięzca meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Bruno Fernandez",
-                  "odds": 3.45
-                },
-                {
-                  "name": "Luciano Emanuel Ambrogi",
-                  "odds": 1.26
-                }
-              ]
-            },
-            {
-              "name": "Bruno Fernandez wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.93
-                },
-                {
-                  "name": "Nie",
-                  "odds": 1.72
-                }
-              ]
-            },
-            {
-              "name": "Luciano Emanuel Ambrogi wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.09
-                },
-                {
-                  "name": "Nie",
-                  "odds": 5.4
-                }
-              ]
-            },
-            {
-              "name": "Wynik w setach",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "2 - 0",
-                  "odds": 6.4
-                },
-                {
-                  "name": "0 - 2",
-                  "odds": 1.72
-                },
-                {
-                  "name": "2 - 1",
-                  "odds": 7.0
-                },
-                {
-                  "name": "1 - 2",
-                  "odds": 3.7
-                }
-              ]
-            },
-            {
-              "name": "Handicap setowy",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Bruno Fernandez (-1,5)",
-                  "odds": 6.4
-                },
-                {
-                  "name": "Luciano Emanuel Ambrogi (+1.5)",
-                  "odds": 1.09
-                },
-                {
-                  "name": "Bruno Fernandez (+1,5)",
-                  "odds": 1.93
-                },
-                {
-                  "name": "Luciano Emanuel Ambrogi (-1.5)",
-                  "odds": 1.72
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": 1310835930566656,
-          "name": "Juan Alejandro Hernandez Serrano - Alan Magadan",
-          "date": "2026-12-18T16:05:00.0000000Z",
-          "date_warsaw": "2026-12-18T17:05:00+01:00",
-          "competition": "La Paz 2 Challenger",
-          "competition_id": 41767,
-          "is_live": false,
-          "teams": [
-            {
-              "name": "Juan Alejandro Hernandez Serrano",
-              "short": "J. Hernandez Serrano"
-            },
-            {
-              "name": "Alan Magadan",
-              "short": "A. Magadan"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Zwycięzca meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Juan Alejandro Hernandez Serrano",
-                  "odds": 2.1
-                },
-                {
-                  "name": "Alan Magadan",
-                  "odds": 1.65
-                }
-              ]
-            },
-            {
-              "name": "Juan Alejandro Hernandez Serrano wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.45
-                },
-                {
-                  "name": "Nie",
-                  "odds": 2.43
-                }
-              ]
-            },
-            {
-              "name": "Alan Magadan wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.27
-                },
-                {
-                  "name": "Nie",
-                  "odds": 3.2
-                }
-              ]
-            },
-            {
-              "name": "Wynik w setach",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "2 - 0",
-                  "odds": 3.3
-                },
-                {
-                  "name": "0 - 2",
-                  "odds": 2.44
-                },
-                {
-                  "name": "2 - 1",
-                  "odds": 4.8
-                },
-                {
-                  "name": "1 - 2",
-                  "odds": 4.1
-                }
-              ]
-            },
-            {
-              "name": "Handicap setowy",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Juan Alejandro Hernandez Serrano (-1,5)",
-                  "odds": 3.3
-                },
-                {
-                  "name": "Alan Magadan (+1.5)",
-                  "odds": 1.27
-                },
-                {
-                  "name": "Juan Alejandro Hernandez Serrano (+1,5)",
-                  "odds": 1.45
-                },
-                {
-                  "name": "Alan Magadan (-1.5)",
-                  "odds": 2.44
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": 1310746489147392,
-          "name": "Oriol Roca Batalla - Eduardo Ribeiro",
-          "date": "2026-12-18T17:10:28.0000000Z",
-          "date_warsaw": "2026-12-18T18:10:28+01:00",
-          "competition": "Blumenau Challenger",
-          "competition_id": 18581,
-          "is_live": false,
-          "teams": [
-            {
-              "name": "Oriol Roca Batalla",
-              "short": "O. Roca Batalla"
-            },
-            {
-              "name": "Eduardo Ribeiro",
-              "short": "E. Ribeiro"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Zwycięzca meczu",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Oriol Roca Batalla",
-                  "odds": 1.5
-                },
-                {
-                  "name": "Eduardo Ribeiro",
-                  "odds": 2.42
-                }
-              ]
-            },
-            {
-              "name": "Oriol Roca Batalla wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.2
-                },
-                {
-                  "name": "Nie",
-                  "odds": 3.75
-                }
-              ]
-            },
-            {
-              "name": "Eduardo Ribeiro wygra seta",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Tak",
-                  "odds": 1.57
-                },
-                {
-                  "name": "Nie",
-                  "odds": 2.17
-                }
-              ]
-            },
-            {
-              "name": "Wynik w setach",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "2 - 0",
-                  "odds": 2.17
-                },
-                {
-                  "name": "0 - 2",
-                  "odds": 4.0
-                },
-                {
-                  "name": "2 - 1",
-                  "odds": 3.9
-                },
-                {
-                  "name": "1 - 2",
-                  "odds": 5.2
-                }
-              ]
-            },
-            {
-              "name": "Handicap setowy",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Oriol Roca Batalla (-1,5)",
-                  "odds": 2.17
-                },
-                {
-                  "name": "Eduardo Ribeiro (+1.5)",
-                  "odds": 1.57
-                },
-                {
-                  "name": "Oriol Roca Batalla (+1,5)",
-                  "odds": 1.2
-                },
-                {
-                  "name": "Eduardo Ribeiro (-1.5)",
-                  "odds": 4.0
+                  "odds": 1.7
                 }
               ]
             }
@@ -7366,8 +7044,8 @@
         {
           "id": 1309949684617216,
           "name": "Juan Pablo Ficovich - Luis Carlos Alvarez Valdes",
-          "date": "2026-12-18T18:00:00.0000000Z",
-          "date_warsaw": "2026-12-18T19:00:00+01:00",
+          "date": "2026-12-18T18:54:14.0000000Z",
+          "date_warsaw": "2026-12-18T19:54:14+01:00",
           "competition": "La Paz 2 Challenger",
           "competition_id": 41767,
           "is_live": false,
@@ -7473,8 +7151,8 @@
         {
           "id": 1310740230176768,
           "name": "Sergio Luis Hernandez Ramirez - Mateus Alves",
-          "date": "2026-12-18T18:00:00.0000000Z",
-          "date_warsaw": "2026-12-18T19:00:00+01:00",
+          "date": "2026-12-18T19:10:14.0000000Z",
+          "date_warsaw": "2026-12-18T20:10:14+01:00",
           "competition": "La Paz 2 Challenger",
           "competition_id": 41767,
           "is_live": false,
@@ -7572,6 +7250,113 @@
                 {
                   "name": "Mateus Alves (-1.5)",
                   "odds": 1.53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1310746489147392,
+          "name": "Oriol Roca Batalla - Eduardo Ribeiro",
+          "date": "2026-12-18T19:17:58.0000000Z",
+          "date_warsaw": "2026-12-18T20:17:58+01:00",
+          "competition": "Blumenau Challenger",
+          "competition_id": 18581,
+          "is_live": false,
+          "teams": [
+            {
+              "name": "Oriol Roca Batalla",
+              "short": "O. Roca Batalla"
+            },
+            {
+              "name": "Eduardo Ribeiro",
+              "short": "E. Ribeiro"
+            }
+          ],
+          "markets": [
+            {
+              "name": "Zwycięzca meczu",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Oriol Roca Batalla",
+                  "odds": 1.5
+                },
+                {
+                  "name": "Eduardo Ribeiro",
+                  "odds": 2.42
+                }
+              ]
+            },
+            {
+              "name": "Oriol Roca Batalla wygra seta",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Tak",
+                  "odds": 1.2
+                },
+                {
+                  "name": "Nie",
+                  "odds": 3.75
+                }
+              ]
+            },
+            {
+              "name": "Eduardo Ribeiro wygra seta",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Tak",
+                  "odds": 1.57
+                },
+                {
+                  "name": "Nie",
+                  "odds": 2.16
+                }
+              ]
+            },
+            {
+              "name": "Wynik w setach",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "2 - 0",
+                  "odds": 2.16
+                },
+                {
+                  "name": "0 - 2",
+                  "odds": 4.0
+                },
+                {
+                  "name": "2 - 1",
+                  "odds": 3.9
+                },
+                {
+                  "name": "1 - 2",
+                  "odds": 5.2
+                }
+              ]
+            },
+            {
+              "name": "Handicap setowy",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Oriol Roca Batalla (-1,5)",
+                  "odds": 2.16
+                },
+                {
+                  "name": "Eduardo Ribeiro (+1.5)",
+                  "odds": 1.57
+                },
+                {
+                  "name": "Oriol Roca Batalla (+1,5)",
+                  "odds": 1.2
+                },
+                {
+                  "name": "Eduardo Ribeiro (-1.5)",
+                  "odds": 4.0
                 }
               ]
             }
