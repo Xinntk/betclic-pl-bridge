@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "source": "direct_betclic",
-  "generated_at_warsaw": "2026-12-23T21:55:55.957069+01:00",
+  "generated_at_warsaw": "2026-12-23T22:41:18.528548+01:00",
   "date_warsaw": "2026-12-23",
   "fallback_max_age_seconds": 5400,
   "sports": {
@@ -9,7 +9,7 @@
       "sport": "football",
       "source": "direct_betclic",
       "stale": false,
-      "event_count": 2,
+      "event_count": 0,
       "stale_event_ids": [],
       "summary_only_event_ids": [],
       "discovery": {
@@ -23,18 +23,25 @@
             "country_name": "Anglia"
           },
           {
-            "id": 551,
-            "name": "Szkocja Championship",
-            "category": "",
-            "country_code": "ND",
-            "country_name": "Szkocja"
-          },
-          {
             "id": 939,
             "name": "Portugalia Segunda Liga",
             "category": "",
             "country_code": "PT",
             "country_name": "Portugalia"
+          },
+          {
+            "id": 33,
+            "name": "Szkocja Premiership",
+            "category": "",
+            "country_code": "ND",
+            "country_name": "Szkocja"
+          },
+          {
+            "id": 26,
+            "name": "Belgia 1. liga",
+            "category": "",
+            "country_code": "BE",
+            "country_name": "Belgia"
           },
           {
             "id": 44,
@@ -70,13 +77,6 @@
             "category": "",
             "country_code": "AT",
             "country_name": "Austria"
-          },
-          {
-            "id": 26,
-            "name": "Belgia 1. liga",
-            "category": "",
-            "country_code": "BE",
-            "country_name": "Belgia"
           },
           {
             "id": 220,
@@ -151,6 +151,13 @@
           {
             "id": 38,
             "name": "Grecja 1. liga",
+            "category": "",
+            "country_code": "GR",
+            "country_name": "Grecja"
+          },
+          {
+            "id": 133,
+            "name": "Grecja Puchar",
             "category": "",
             "country_code": "GR",
             "country_name": "Grecja"
@@ -275,8 +282,8 @@
             "country_name": "Szkocja"
           },
           {
-            "id": 33,
-            "name": "Szkocja Premiership",
+            "id": 551,
+            "name": "Szkocja Championship",
             "category": "",
             "country_code": "ND",
             "country_name": "Szkocja"
@@ -326,14 +333,14 @@
         ],
         "selected_competition_ids": [
           3,
-          551,
           939,
+          33,
+          26,
           44,
           41,
           28,
           229,
           35,
-          26,
           220,
           88,
           475,
@@ -345,6 +352,7 @@
           4,
           19,
           38,
+          133,
           29001,
           7,
           213,
@@ -362,7 +370,7 @@
           2836,
           32,
           63,
-          33,
+          551,
           27,
           37,
           124,
@@ -375,320 +383,7 @@
         "errors": []
       },
       "errors": [],
-      "events": [
-        {
-          "id": 1309863442382848,
-          "name": "Arbroath - Inverness Caledonian Thistle",
-          "date": "2026-12-23T19:30:00.0000000Z",
-          "date_warsaw": "2026-12-23T20:30:00+01:00",
-          "competition": "Szkocja Championship",
-          "competition_id": 551,
-          "is_live": true,
-          "teams": [
-            {
-              "name": "Arbroath",
-              "short": "Arbroath"
-            },
-            {
-              "name": "Inverness Caledonian Thistle",
-              "short": "I Caledonian Thistle"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Wynik meczu (z wyłączeniem dogrywki)",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Arbroath",
-                  "odds": 4.2
-                },
-                {
-                  "name": "Remis ",
-                  "odds": 1.62
-                },
-                {
-                  "name": "Inverness Caledonian Thistle",
-                  "odds": 2.95
-                }
-              ]
-            },
-            {
-              "name": "Podwójna Szansa",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Arbroath lub remis",
-                  "odds": 1.17
-                },
-                {
-                  "name": "Arbroath lub I Caledonian Thistle",
-                  "odds": 1.65
-                },
-                {
-                  "name": "Remis lub Inverness Caledonian Thistle",
-                  "odds": 1.09
-                }
-              ]
-            },
-            {
-              "name": "Gole Powyżej/Poniżej",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.55
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 1.9
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 3.75
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 1.11
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 7.0
-                }
-              ]
-            },
-            {
-              "name": "Liczba goli - Arbroath",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 2.8
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 1.23
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 6.0
-                }
-              ]
-            },
-            {
-              "name": "Liczba goli - Inverness Caledonian Thistle",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 2.25
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 1.38
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 5.25
-                }
-              ]
-            },
-            {
-              "name": "Handicap",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Arbroath (-2)",
-                  "odds": 25.0
-                },
-                {
-                  "name": "Remis (Arbroath -2)",
-                  "odds": 10.5
-                },
-                {
-                  "name": "Arbroath (-1)",
-                  "odds": 15.0
-                },
-                {
-                  "name": "Remis (Arbroath -1)",
-                  "odds": 4.4
-                },
-                {
-                  "name": "Inverness Caledonian Thistle (+1)",
-                  "odds": 1.13
-                },
-                {
-                  "name": "Arbroath (+1)",
-                  "odds": 1.25
-                },
-                {
-                  "name": "Remis (Arbroath +1)",
-                  "odds": 3.4
-                },
-                {
-                  "name": "Inverness Caledonian Thistle (-1)",
-                  "odds": 11.5
-                },
-                {
-                  "name": "Remis (Arbroath +2)",
-                  "odds": 8.0
-                },
-                {
-                  "name": "Inverness Caledonian Thistle (-2)",
-                  "odds": 25.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": 1309872268251136,
-          "name": "Ayr - Greenock Morton",
-          "date": "2026-12-23T19:45:00.0000000Z",
-          "date_warsaw": "2026-12-23T20:45:00+01:00",
-          "competition": "Szkocja Championship",
-          "competition_id": 551,
-          "is_live": true,
-          "teams": [
-            {
-              "name": "Ayr",
-              "short": "Ayr"
-            },
-            {
-              "name": "Greenock Morton",
-              "short": "Greenock Morton"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Wynik meczu (z wyłączeniem dogrywki)",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Ayr",
-                  "odds": 1.4
-                },
-                {
-                  "name": "Remis ",
-                  "odds": 2.7
-                },
-                {
-                  "name": "Greenock Morton",
-                  "odds": 9.75
-                }
-              ]
-            },
-            {
-              "name": "Podwójna Szansa",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Ayr lub remis",
-                  "odds": 1.01
-                },
-                {
-                  "name": "Ayr lub Greenock Morton",
-                  "odds": 1.19
-                },
-                {
-                  "name": "Remis lub Greenock Morton",
-                  "odds": 1.95
-                }
-              ]
-            },
-            {
-              "name": "Gole Powyżej/Poniżej",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.13
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 3.5
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 1.95
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 1.52
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 3.6
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.12
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 5.9
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 20.0
-                }
-              ]
-            },
-            {
-              "name": "Liczba goli - Ayr",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.25
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 2.7
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 2.15
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 1.38
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 4.25
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 1.05
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 8.0
-                }
-              ]
-            },
-            {
-              "name": "Liczba goli - Greenock Morton",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 3.5
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 1.13
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 15.0
-                }
-              ]
-            }
-          ]
-        }
-      ],
+      "events": [],
       "fallback_max_age_seconds": 5400
     },
     "tennis": {
