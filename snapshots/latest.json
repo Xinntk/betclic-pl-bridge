@@ -1,15 +1,15 @@
 {
   "schema_version": 3,
   "source": "direct_betclic",
-  "generated_at_warsaw": "2026-12-23T22:41:18.528548+01:00",
-  "date_warsaw": "2026-12-23",
+  "generated_at_warsaw": "2026-12-24T02:03:03.528148+01:00",
+  "date_warsaw": "2026-12-24",
   "fallback_max_age_seconds": 5400,
   "sports": {
     "football": {
       "sport": "football",
       "source": "direct_betclic",
       "stale": false,
-      "event_count": 0,
+      "event_count": 5,
       "stale_event_ids": [],
       "summary_only_event_ids": [],
       "discovery": {
@@ -21,13 +21,6 @@
             "category": "",
             "country_code": "EN",
             "country_name": "Anglia"
-          },
-          {
-            "id": 939,
-            "name": "Portugalia Segunda Liga",
-            "category": "",
-            "country_code": "PT",
-            "country_name": "Portugalia"
           },
           {
             "id": 33,
@@ -42,6 +35,20 @@
             "category": "",
             "country_code": "BE",
             "country_name": "Belgia"
+          },
+          {
+            "id": 124,
+            "name": "Turcja Puchar",
+            "category": "",
+            "country_code": "TR",
+            "country_name": "Turcja"
+          },
+          {
+            "id": 32,
+            "name": "Liga Betclic",
+            "category": "",
+            "country_code": "PT",
+            "country_name": "Portugalia"
           },
           {
             "id": 44,
@@ -268,8 +275,8 @@
             "country_name": "Polska"
           },
           {
-            "id": 32,
-            "name": "Liga Betclic",
+            "id": 939,
+            "name": "Portugalia Segunda Liga",
             "category": "",
             "country_code": "PT",
             "country_name": "Portugalia"
@@ -303,13 +310,6 @@
             "country_name": "Turcja"
           },
           {
-            "id": 124,
-            "name": "Turcja Puchar",
-            "category": "",
-            "country_code": "TR",
-            "country_name": "Turcja"
-          },
-          {
             "id": 6,
             "name": "Serie A",
             "category": "",
@@ -333,9 +333,10 @@
         ],
         "selected_competition_ids": [
           3,
-          939,
           33,
           26,
+          124,
+          32,
           44,
           41,
           28,
@@ -368,22 +369,793 @@
           1146,
           1749,
           2836,
-          32,
+          939,
           63,
           551,
           27,
           37,
-          124,
           6,
           50,
           30
         ],
-        "filtered_out": 1,
+        "filtered_out": 0,
         "partial": false,
         "errors": []
       },
       "errors": [],
-      "events": [],
+      "events": [
+        {
+          "id": 1315548648448006,
+          "name": "Gazisehir Gaziantep FK - Balikesirspor",
+          "date": "2026-12-24T10:00:00.0000000Z",
+          "date_warsaw": "2026-12-24T11:00:00+01:00",
+          "competition": "Turcja Puchar",
+          "competition_id": 124,
+          "is_live": false,
+          "teams": [
+            {
+              "name": "Gazisehir Gaziantep FK",
+              "short": "Gazisehir Gaziantep FK"
+            },
+            {
+              "name": "Balikesirspor",
+              "short": "Balikesirspor"
+            }
+          ],
+          "markets": [
+            {
+              "name": "Wynik meczu (z wyłączeniem dogrywki)",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Gazisehir Gaziantep FK",
+                  "odds": 1.14
+                },
+                {
+                  "name": "Remis ",
+                  "odds": 7.25
+                },
+                {
+                  "name": "Balikesirspor",
+                  "odds": 12.0
+                }
+              ]
+            },
+            {
+              "name": "Zwycięzca rywalizacji",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Gazisehir Gaziantep FK",
+                  "odds": 1.05
+                },
+                {
+                  "name": "Balikesirspor",
+                  "odds": 6.6
+                }
+              ]
+            },
+            {
+              "name": "Gole Powyżej/Poniżej",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 1.05
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 6.6
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 1.24
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 3.43
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 1.63
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 2.05
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 2.38
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.47
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 3.73
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.2
+                },
+                {
+                  "name": "Powyżej 6,5",
+                  "odds": 5.75
+                },
+                {
+                  "name": "Poniżej 6,5",
+                  "odds": 1.05
+                }
+              ]
+            },
+            {
+              "name": "Podwójna Szansa",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Gazisehir Gaziantep FK lub remis",
+                  "odds": 1.03
+                },
+                {
+                  "name": "Gazisehir Gaziantep FK lub Balikesirspor",
+                  "odds": 1.06
+                },
+                {
+                  "name": "Remis lub Balikesirspor",
+                  "odds": 4.95
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - Gazisehir Gaziantep FK",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 1.15
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 4.3
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 1.51
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 2.28
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 2.27
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.52
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 3.75
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.2
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 6.25
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.07
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - Balikesirspor",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 0,5",
+                  "odds": 1.67
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 2.0
+                },
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 4.1
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 1.17
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 17.25
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 1.02
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1315549278642176,
+          "name": "Keciorengucu - Kocaelispor",
+          "date": "2026-12-24T12:00:00.0000000Z",
+          "date_warsaw": "2026-12-24T13:00:00+01:00",
+          "competition": "Turcja Puchar",
+          "competition_id": 124,
+          "is_live": false,
+          "teams": [
+            {
+              "name": "Keciorengucu",
+              "short": "Keciorengucu"
+            },
+            {
+              "name": "Kocaelispor",
+              "short": "Kocaelispor"
+            }
+          ],
+          "markets": [
+            {
+              "name": "Wynik meczu (z wyłączeniem dogrywki)",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Keciorengucu",
+                  "odds": 3.3
+                },
+                {
+                  "name": "Remis ",
+                  "odds": 3.93
+                },
+                {
+                  "name": "Kocaelispor",
+                  "odds": 1.84
+                }
+              ]
+            },
+            {
+              "name": "Zwycięzca rywalizacji",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Keciorengucu",
+                  "odds": 2.37
+                },
+                {
+                  "name": "Kocaelispor",
+                  "odds": 1.48
+                }
+              ]
+            },
+            {
+              "name": "Podwójna Szansa",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Keciorengucu lub remis",
+                  "odds": 1.82
+                },
+                {
+                  "name": "Keciorengucu lub Kocaelispor",
+                  "odds": 1.21
+                },
+                {
+                  "name": "Remis lub Kocaelispor",
+                  "odds": 1.28
+                }
+              ]
+            },
+            {
+              "name": "Gole Powyżej/Poniżej",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 0,5",
+                  "odds": 1.02
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 8.5
+                },
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 1.17
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 4.1
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 1.56
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 2.17
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 2.4
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.46
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 3.98
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.18
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 6.5
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.06
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - Keciorengucu",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 0,5",
+                  "odds": 1.31
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 3.07
+                },
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 2.45
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 1.45
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 6.4
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 1.1
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 8.75
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.01
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 10.0
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.01
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - Kocaelispor",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 0,5",
+                  "odds": 1.14
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 5.0
+                },
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 1.72
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 1.92
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 3.32
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 1.28
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 6.0
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.07
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 9.0
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.01
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1315549101432832,
+          "name": "Goztepe - Corum Belediyespor",
+          "date": "2026-12-24T14:00:00.0000000Z",
+          "date_warsaw": "2026-12-24T15:00:00+01:00",
+          "competition": "Turcja Puchar",
+          "competition_id": 124,
+          "is_live": false,
+          "teams": [
+            {
+              "name": "Goztepe",
+              "short": "Goztepe"
+            },
+            {
+              "name": "Corum Belediyespor",
+              "short": "Corum Belediyespor"
+            }
+          ],
+          "markets": [
+            {
+              "name": "Wynik meczu (z wyłączeniem dogrywki)",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Goztepe",
+                  "odds": 1.42
+                },
+                {
+                  "name": "Remis ",
+                  "odds": 4.5
+                },
+                {
+                  "name": "Corum Belediyespor",
+                  "odds": 5.9
+                }
+              ]
+            },
+            {
+              "name": "Zwycięzca rywalizacji",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Goztepe",
+                  "odds": 1.2
+                },
+                {
+                  "name": "Corum Belediyespor",
+                  "odds": 3.7
+                }
+              ]
+            },
+            {
+              "name": "Gole Powyżej/Poniżej",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 0,5",
+                  "odds": 1.02
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 8.5
+                },
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 1.17
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 4.05
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 1.57
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 2.15
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 4.0
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.17
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 6.5
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.06
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - Goztepe",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 0,5",
+                  "odds": 1.06
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 7.5
+                },
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 1.47
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 2.38
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 2.22
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 1.45
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 4.1
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.14
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 7.5
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.03
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - Corum Belediyespor",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 0,5",
+                  "odds": 1.53
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 2.25
+                },
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 3.35
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 1.23
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 13.25
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 1.03
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 9.75
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.01
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1315549165387776,
+          "name": "Trabzonspor - Sebat Genclik Spor",
+          "date": "2026-12-24T16:00:00.0000000Z",
+          "date_warsaw": "2026-12-24T17:00:00+01:00",
+          "competition": "Turcja Puchar",
+          "competition_id": 124,
+          "is_live": false,
+          "teams": [
+            {
+              "name": "Trabzonspor",
+              "short": "Trabzonspor"
+            },
+            {
+              "name": "Sebat Genclik Spor",
+              "short": "Sebat Genclik Spor"
+            }
+          ],
+          "markets": [
+            {
+              "name": "Wynik meczu (z wyłączeniem dogrywki)",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Trabzonspor",
+                  "odds": 1.13
+                },
+                {
+                  "name": "Remis ",
+                  "odds": 7.75
+                },
+                {
+                  "name": "Sebat Genclik Spor",
+                  "odds": 12.25
+                }
+              ]
+            },
+            {
+              "name": "Gole Powyżej/Poniżej",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 1.92
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1315548710305796,
+          "name": "Besiktas - Eskisehirspor",
+          "date": "2026-12-24T17:30:00.0000000Z",
+          "date_warsaw": "2026-12-24T18:30:00+01:00",
+          "competition": "Turcja Puchar",
+          "competition_id": 124,
+          "is_live": false,
+          "teams": [
+            {
+              "name": "Besiktas",
+              "short": "Besiktas"
+            },
+            {
+              "name": "Eskisehirspor",
+              "short": "Eskisehirspor"
+            }
+          ],
+          "markets": [
+            {
+              "name": "Wynik meczu (z wyłączeniem dogrywki)",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Besiktas",
+                  "odds": 1.03
+                },
+                {
+                  "name": "Remis ",
+                  "odds": 11.25
+                },
+                {
+                  "name": "Eskisehirspor",
+                  "odds": 27.0
+                }
+              ]
+            },
+            {
+              "name": "Zwycięzca rywalizacji",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Besiktas",
+                  "odds": 1.01
+                },
+                {
+                  "name": "Eskisehirspor",
+                  "odds": 9.5
+                }
+              ]
+            },
+            {
+              "name": "Gole Powyżej/Poniżej",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 1.02
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 8.5
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 1.11
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 5.1
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 1.33
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 2.88
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 1.75
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.89
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 2.5
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.43
+                }
+              ]
+            },
+            {
+              "name": "Podwójna Szansa",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Besiktas lub remis",
+                  "odds": 1.01
+                },
+                {
+                  "name": "Besiktas lub Eskisehirspor",
+                  "odds": 1.01
+                },
+                {
+                  "name": "Remis lub Eskisehirspor",
+                  "odds": 7.75
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "fallback_max_age_seconds": 5400
     },
     "tennis": {
