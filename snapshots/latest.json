@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "source": "direct_betclic",
-  "generated_at_warsaw": "2026-12-24T16:33:27.064343+01:00",
+  "generated_at_warsaw": "2026-12-24T21:23:14.175829+01:00",
   "date_warsaw": "2026-12-24",
   "fallback_max_age_seconds": 5400,
   "sports": {
@@ -9,7 +9,7 @@
       "sport": "football",
       "source": "direct_betclic",
       "stale": false,
-      "event_count": 3,
+      "event_count": 0,
       "stale_event_ids": [],
       "summary_only_event_ids": [],
       "discovery": {
@@ -23,11 +23,25 @@
             "country_name": "Anglia"
           },
           {
-            "id": 124,
-            "name": "Turcja Puchar",
+            "id": 33,
+            "name": "Szkocja Premiership",
             "category": "",
-            "country_code": "TR",
-            "country_name": "Turcja"
+            "country_code": "ND",
+            "country_name": "Szkocja"
+          },
+          {
+            "id": 26,
+            "name": "Belgia 1. liga",
+            "category": "",
+            "country_code": "BE",
+            "country_name": "Belgia"
+          },
+          {
+            "id": 32,
+            "name": "Liga Betclic",
+            "category": "",
+            "country_code": "PT",
+            "country_name": "Portugalia"
           },
           {
             "id": 44,
@@ -63,13 +77,6 @@
             "category": "",
             "country_code": "AT",
             "country_name": "Austria"
-          },
-          {
-            "id": 26,
-            "name": "Belgia 1. liga",
-            "category": "",
-            "country_code": "BE",
-            "country_name": "Belgia"
           },
           {
             "id": 220,
@@ -261,13 +268,6 @@
             "country_name": "Polska"
           },
           {
-            "id": 32,
-            "name": "Liga Betclic",
-            "category": "",
-            "country_code": "PT",
-            "country_name": "Portugalia"
-          },
-          {
             "id": 939,
             "name": "Portugalia Segunda Liga",
             "category": "",
@@ -277,13 +277,6 @@
           {
             "id": 63,
             "name": "Szkocja FA Cup",
-            "category": "",
-            "country_code": "ND",
-            "country_name": "Szkocja"
-          },
-          {
-            "id": 33,
-            "name": "Szkocja Premiership",
             "category": "",
             "country_code": "ND",
             "country_name": "Szkocja"
@@ -333,13 +326,14 @@
         ],
         "selected_competition_ids": [
           3,
-          124,
+          33,
+          26,
+          32,
           44,
           41,
           28,
           229,
           35,
-          26,
           220,
           88,
           475,
@@ -367,10 +361,8 @@
           1146,
           1749,
           2836,
-          32,
           939,
           63,
-          33,
           551,
           27,
           37,
@@ -383,399 +375,7 @@
         "errors": []
       },
       "errors": [],
-      "events": [
-        {
-          "id": 1315549101432832,
-          "name": "Goztepe - Corum Belediyespor",
-          "date": "2026-12-24T14:00:00.0000000Z",
-          "date_warsaw": "2026-12-24T15:00:00+01:00",
-          "competition": "Turcja Puchar",
-          "competition_id": 124,
-          "is_live": false,
-          "teams": [
-            {
-              "name": "Goztepe",
-              "short": "Goztepe"
-            },
-            {
-              "name": "Corum Belediyespor",
-              "short": "Corum Belediyespor"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Wynik meczu (z wyłączeniem dogrywki)",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Goztepe",
-                  "odds": 2.6
-                },
-                {
-                  "name": "Remis ",
-                  "odds": 1.72
-                },
-                {
-                  "name": "Corum Belediyespor",
-                  "odds": 4.9
-                }
-              ]
-            },
-            {
-              "name": "Zwycięzca rywalizacji",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Goztepe",
-                  "odds": 1.42
-                },
-                {
-                  "name": "Corum Belediyespor",
-                  "odds": 2.25
-                }
-              ]
-            },
-            {
-              "name": "Podwójna Szansa",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Goztepe lub remis",
-                  "odds": 1.08
-                },
-                {
-                  "name": "Goztepe lub Corum Belediyespor",
-                  "odds": 1.62
-                },
-                {
-                  "name": "Remis lub Corum Belediyespor",
-                  "odds": 1.25
-                }
-              ]
-            },
-            {
-              "name": "Gole Powyżej/Poniżej",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 1.53
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 2.0
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 3.5
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 1.16
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 6.75
-                }
-              ]
-            },
-            {
-              "name": "Liczba goli - Goztepe",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 2.05
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 1.5
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 5.0
-                },
-                {
-                  "name": "Poniżej 1,5",
-                  "odds": 1.03
-                },
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 15.0
-                }
-              ]
-            },
-            {
-              "name": "Liczba goli - Corum Belediyespor",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 0,5",
-                  "odds": 3.05
-                },
-                {
-                  "name": "Poniżej 0,5",
-                  "odds": 1.22
-                },
-                {
-                  "name": "Powyżej 1,5",
-                  "odds": 7.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": 1315549165387776,
-          "name": "Trabzonspor - Sebat Genclik Spor",
-          "date": "2026-12-24T16:00:00.0000000Z",
-          "date_warsaw": "2026-12-24T17:00:00+01:00",
-          "competition": "Turcja Puchar",
-          "competition_id": 124,
-          "is_live": false,
-          "teams": [
-            {
-              "name": "Trabzonspor",
-              "short": "Trabzonspor"
-            },
-            {
-              "name": "Sebat Genclik Spor",
-              "short": "Sebat Genclik Spor"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Wynik meczu (z wyłączeniem dogrywki)",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Trabzonspor",
-                  "odds": 1.05
-                },
-                {
-                  "name": "Remis ",
-                  "odds": 9.5
-                },
-                {
-                  "name": "Sebat Genclik Spor",
-                  "odds": 17.0
-                }
-              ]
-            },
-            {
-              "name": "Zwycięzca rywalizacji",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Trabzonspor",
-                  "odds": 1.02
-                },
-                {
-                  "name": "Sebat Genclik Spor",
-                  "odds": 8.75
-                }
-              ]
-            },
-            {
-              "name": "Podwójna Szansa",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Trabzonspor lub remis",
-                  "odds": 1.01
-                },
-                {
-                  "name": "Trabzonspor lub Sebat Genclik Spor",
-                  "odds": 1.02
-                },
-                {
-                  "name": "Remis lub Sebat Genclik Spor",
-                  "odds": 7.75
-                }
-              ]
-            },
-            {
-              "name": "Gole Powyżej/Poniżej",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.06
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 5.5
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 1.23
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 3.28
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 1.54
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 2.12
-                },
-                {
-                  "name": "Powyżej 5,5",
-                  "odds": 2.1
-                },
-                {
-                  "name": "Poniżej 5,5",
-                  "odds": 1.55
-                },
-                {
-                  "name": "Powyżej 6,5",
-                  "odds": 3.03
-                },
-                {
-                  "name": "Poniżej 6,5",
-                  "odds": 1.26
-                },
-                {
-                  "name": "Powyżej 7,5",
-                  "odds": 4.5
-                },
-                {
-                  "name": "Poniżej 7,5",
-                  "odds": 1.12
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": 1315548710305796,
-          "name": "Besiktas - Eskisehirspor",
-          "date": "2026-12-24T17:30:00.0000000Z",
-          "date_warsaw": "2026-12-24T18:30:00+01:00",
-          "competition": "Turcja Puchar",
-          "competition_id": 124,
-          "is_live": false,
-          "teams": [
-            {
-              "name": "Besiktas",
-              "short": "Besiktas"
-            },
-            {
-              "name": "Eskisehirspor",
-              "short": "Eskisehirspor"
-            }
-          ],
-          "markets": [
-            {
-              "name": "Wynik meczu (z wyłączeniem dogrywki)",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Besiktas",
-                  "odds": 1.02
-                },
-                {
-                  "name": "Remis ",
-                  "odds": 12.0
-                },
-                {
-                  "name": "Eskisehirspor",
-                  "odds": 30.0
-                }
-              ]
-            },
-            {
-              "name": "Zwycięzca rywalizacji",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Besiktas",
-                  "odds": 1.01
-                },
-                {
-                  "name": "Eskisehirspor",
-                  "odds": 9.75
-                }
-              ]
-            },
-            {
-              "name": "Gole Powyżej/Poniżej",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Powyżej 2,5",
-                  "odds": 1.05
-                },
-                {
-                  "name": "Poniżej 2,5",
-                  "odds": 6.75
-                },
-                {
-                  "name": "Powyżej 3,5",
-                  "odds": 1.18
-                },
-                {
-                  "name": "Poniżej 3,5",
-                  "odds": 3.95
-                },
-                {
-                  "name": "Powyżej 4,5",
-                  "odds": 1.44
-                },
-                {
-                  "name": "Poniżej 4,5",
-                  "odds": 2.47
-                },
-                {
-                  "name": "Powyżej 5,5",
-                  "odds": 1.9
-                },
-                {
-                  "name": "Poniżej 5,5",
-                  "odds": 1.74
-                },
-                {
-                  "name": "Powyżej 6,5",
-                  "odds": 2.7
-                },
-                {
-                  "name": "Poniżej 6,5",
-                  "odds": 1.37
-                },
-                {
-                  "name": "Powyżej 7,5",
-                  "odds": 4.0
-                },
-                {
-                  "name": "Poniżej 7,5",
-                  "odds": 1.18
-                }
-              ]
-            },
-            {
-              "name": "Podwójna Szansa",
-              "suspended": false,
-              "selections": [
-                {
-                  "name": "Besiktas lub remis",
-                  "odds": 1.01
-                },
-                {
-                  "name": "Besiktas lub Eskisehirspor",
-                  "odds": 1.01
-                },
-                {
-                  "name": "Remis lub Eskisehirspor",
-                  "odds": 9.25
-                }
-              ]
-            }
-          ]
-        }
-      ],
+      "events": [],
       "fallback_max_age_seconds": 5400
     },
     "tennis": {
