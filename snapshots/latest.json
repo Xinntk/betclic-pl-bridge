@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "source": "direct_betclic",
-  "generated_at_warsaw": "2026-12-28T18:40:14.856605+01:00",
+  "generated_at_warsaw": "2026-12-28T18:58:17.712383+01:00",
   "date_warsaw": "2026-12-28",
   "fallback_max_age_seconds": 5400,
   "sports": {
@@ -9,7 +9,7 @@
       "sport": "football",
       "source": "direct_betclic",
       "stale": false,
-      "event_count": 2,
+      "event_count": 3,
       "stale_event_ids": [],
       "summary_only_event_ids": [],
       "discovery": {
@@ -382,13 +382,7 @@
         "partial": false,
         "errors": []
       },
-      "errors": [
-        {
-          "stage": "validation",
-          "detail": "dropped 1 malformed event row(s)",
-          "malformed_event_count": 1
-        }
-      ],
+      "errors": [],
       "events": [
         {
           "id": 1314104173146112,
@@ -816,6 +810,199 @@
                 },
                 {
                   "name": "Poniżej 3,5",
+                  "odds": 1.01
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1314104231862272,
+          "name": "Porto - Nacional Madeira",
+          "date": "2026-12-28T20:45:00.0000000Z",
+          "date_warsaw": "2026-12-28T21:45:00+01:00",
+          "competition": "Liga Betclic",
+          "competition_id": 32,
+          "is_live": true,
+          "teams": [
+            {
+              "name": "Porto",
+              "short": "Porto"
+            },
+            {
+              "name": "Nacional Madeira",
+              "short": "Nacional Madeira"
+            }
+          ],
+          "markets": [
+            {
+              "name": "Wynik meczu (z wyłączeniem dogrywki)",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Porto",
+                  "odds": 1.1
+                },
+                {
+                  "name": "Remis ",
+                  "odds": 8.5
+                },
+                {
+                  "name": "Nacional Madeira",
+                  "odds": 19.5
+                }
+              ]
+            },
+            {
+              "name": "Podwójna Szansa",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Porto lub remis",
+                  "odds": 1.02
+                },
+                {
+                  "name": "Porto lub Nacional Madeira",
+                  "odds": 1.04
+                },
+                {
+                  "name": "Remis lub Nacional Madeira",
+                  "odds": 6.25
+                }
+              ]
+            },
+            {
+              "name": "Gole Powyżej/Poniżej",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 1.1
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 5.5
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 1.37
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 2.78
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 1.94
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.74
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 3.03
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.31
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 5.0
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.12
+                }
+              ]
+            },
+            {
+              "name": "Oba zespoły strzelą gola lub Powyżej 2,5 gola w meczu",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Tak",
+                  "odds": 1.22
+                },
+                {
+                  "name": "Nie",
+                  "odds": 3.7
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - Porto",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 1.19
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 4.15
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 1.61
+                },
+                {
+                  "name": "Poniżej 2,5",
+                  "odds": 2.17
+                },
+                {
+                  "name": "Powyżej 3,5",
+                  "odds": 2.53
+                },
+                {
+                  "name": "Poniżej 3,5",
+                  "odds": 1.46
+                },
+                {
+                  "name": "Powyżej 4,5",
+                  "odds": 4.35
+                },
+                {
+                  "name": "Poniżej 4,5",
+                  "odds": 1.18
+                },
+                {
+                  "name": "Powyżej 5,5",
+                  "odds": 7.5
+                },
+                {
+                  "name": "Poniżej 5,5",
+                  "odds": 1.06
+                }
+              ]
+            },
+            {
+              "name": "Liczba goli - Nacional Madeira",
+              "suspended": false,
+              "selections": [
+                {
+                  "name": "Powyżej 0,5",
+                  "odds": 2.3
+                },
+                {
+                  "name": "Poniżej 0,5",
+                  "odds": 1.55
+                },
+                {
+                  "name": "Powyżej 1,5",
+                  "odds": 7.25
+                },
+                {
+                  "name": "Poniżej 1,5",
+                  "odds": 1.06
+                },
+                {
+                  "name": "Powyżej 2,5",
+                  "odds": 55.0
+                },
+                {
+                  "name": "Poniżej 2,5",
                   "odds": 1.01
                 }
               ]
