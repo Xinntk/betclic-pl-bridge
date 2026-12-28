@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "source": "direct_betclic",
-  "generated_at_warsaw": "2026-12-28T08:06:08.778522+01:00",
+  "generated_at_warsaw": "2026-12-28T08:23:24.081777+01:00",
   "date_warsaw": "2026-12-28",
   "fallback_max_age_seconds": 5400,
   "sports": {
@@ -10,7 +10,9 @@
       "source": "direct_betclic",
       "stale": false,
       "event_count": 3,
-      "stale_event_ids": [],
+      "stale_event_ids": [
+        1314104248643584
+      ],
       "summary_only_event_ids": [],
       "discovery": {
         "source": "competitions",
@@ -308,6 +310,20 @@
             "category": "",
             "country_code": "TR",
             "country_name": "Turcja"
+          },
+          {
+            "id": 50,
+            "name": "Włochy Puchar",
+            "category": "",
+            "country_code": "IT",
+            "country_name": "Włochy"
+          },
+          {
+            "id": 30,
+            "name": "Włochy Serie B",
+            "category": "",
+            "country_code": "IT",
+            "country_name": "Włochy"
           }
         ],
         "selected_competition_ids": [
@@ -352,13 +368,28 @@
           33,
           551,
           27,
-          37
+          37,
+          50,
+          30
         ],
         "filtered_out": 0,
         "partial": false,
         "errors": []
       },
-      "errors": [],
+      "errors": [
+        {
+          "stage": "validation",
+          "detail": "dropped 1 malformed event row(s)",
+          "malformed_event_count": 1
+        },
+        {
+          "stage": "discovery_missing",
+          "event_id": 1314104248643584,
+          "detail": "event missing from current discovery; reused recent same-day snapshot",
+          "reused_previous": true,
+          "fallback_age_seconds": 1035.3
+        }
+      ],
       "events": [
         {
           "id": 1314104173146112,
@@ -776,7 +807,14 @@
                 }
               ]
             }
-          ]
+          ],
+          "_snapshot_meta": {
+            "stale": true,
+            "reason": "missing_from_discovery",
+            "stale_since_warsaw": "2026-12-28T08:06:08.778522+01:00",
+            "fallback_age_seconds": 1035.3,
+            "max_fallback_age_seconds": 5400
+          }
         },
         {
           "id": 1314104231862272,
